@@ -100,3 +100,13 @@ sh scripts/publish.sh "Add TOVIQU"
 ```
 
 `apps.json` に `TODO` が残っていると止まる。
+
+## 法人向けサービス
+
+「TETRA 採用コンテンツ制作」の紹介枠（`#biz`）。サービス名と紹介文だけを載せる。販売条件の全文はここには置かない。
+
+- 正式ページは tetra2585.com 側（Squarespace）に一本化する。候補は https://tetra2585.com/recruitment
+- 正式ページの公開と表示を確かめたら、`index.html` の `BIZ_URL` に URL を入れる。枠のリンク「サービス内容・料金のご案内」とフッターのリンクが有効になる。空のあいだは「準備中」と出て、リンクにならない
+- リンクのタップは `biz`（`from` = list・footer）で数える
+- アプリのサポート窓口・規約・月額料金は、このサービスに使わない
+- Squarespace に貼る原稿は `handoff/`（公開しないフォルダ。`.gitignore` に入れてある）
