@@ -9,7 +9,9 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="tetra2585 Apps">
 <meta property="og:description" content="毎日を、ちょっとやさしくする iPhone アプリ / Small apps for kinder days">
-<meta property="og:image" content="https://tetra2585.github.io/apps/assets/niko/og.jpg">
+<meta property="og:url" content="https://tetra2585.com/apps/">
+<meta property="og:image" content="https://tetra2585.com/apps/assets/niko/og.jpg">
+<link rel="canonical" href="https://tetra2585.com/apps/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icons/miveliq.jpg">
 <link rel="apple-touch-icon" href="icons/miveliq.jpg">
@@ -1777,7 +1779,7 @@
       x.restore();
       x.textAlign = 'left'; x.fillStyle = '#F2F8FF'; x.font = '700 44px ' + body;
       if (pick) wrap(x, (pick[lang] || pick.en).tagline, 90, 1730, 900, 60, lang === 'ja');
-      x.fillStyle = '#fff'; x.font = '800 40px ' + en; x.fillText('tetra2585.github.io/apps', 90, 1850);
+      x.fillStyle = '#fff'; x.font = '800 40px ' + en; x.fillText('tetra2585.com/apps', 90, 1850);
       return new Promise(function (ok, ng) { c.toBlob(function (b) { b ? ok(b) : ng(); }, 'image/png'); });
     });
   }
@@ -1846,7 +1848,7 @@
       x.fillStyle = '#B7E3FF'; x.font = '800 48px ' + en; x.fillText('STEPS', 86 + nw + 22, 1680);
       x.textAlign = 'right'; x.fillStyle = '#4FB3FF'; x.font = '900 ' + (lang === 'ja' ? 56 : 50) + 'px ' + body; x.fillText(S.ranks[rank], 994, 1590);
       x.fillStyle = '#F2F8FF'; x.font = '700 40px ' + body; x.fillText(fmt(S.best, { n: bestRate }), 994, 1672);
-      x.textAlign = 'left'; x.fillStyle = '#fff'; x.font = '800 40px ' + en; x.fillText('tetra2585.github.io/apps', 90, 1850);
+      x.textAlign = 'left'; x.fillStyle = '#fff'; x.font = '800 40px ' + en; x.fillText('tetra2585.com/apps', 90, 1850);
       return new Promise(function (ok, ng) { c.toBlob(function (b) { b ? ok({ blob: b, rank: rank }) : ng(); }, 'image/png'); });
     });
   }
@@ -1886,7 +1888,7 @@
       }
       x.textBaseline = 'alphabetic'; x.shadowColor = 'rgba(0,0,0,.6)'; x.shadowBlur = 10;
       x.fillStyle = '#4FB3FF'; x.font = '800 30px "Outfit", sans-serif'; x.fillText('T E T R A   N I K O', 40, 76);
-      x.fillStyle = '#fff'; x.font = '800 28px "Outfit", sans-serif'; x.fillText('tetra2585.github.io/apps', 40, 1244);
+      x.fillStyle = '#fff'; x.font = '800 28px "Outfit", sans-serif'; x.fillText('tetra2585.com/apps', 40, 1244);
       x.shadowBlur = 0;
       requestAnimationFrame(draw);
     }

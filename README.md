@@ -1,7 +1,8 @@
 # tetra2585 Apps
 
 個人開発の iPhone アプリの一覧ページ。各 SNS のプロフィールのリンクに使う（LOVOW・Miveliq で共通）。
-このフォルダがそのまま GitHub Pages で公開されている: https://tetra2585.github.io/apps/ （リポジトリ `tetra2585/apps`、`main` のルート）
+公開先は https://tetra2585.com/apps/ 。このフォルダ（リポジトリ `tetra2585/apps`）が元のファイルで、`sh scripts/publish.sh` が公開用のファイルを `handoff/site/apps/`（リポジトリ `tetra2585/tetra2585.com` の手元の写し）へ写して送る。
+古い URL https://tetra2585.github.io/apps/ は、`docs/` の転送ページ（`tetra2585/apps` の GitHub Pages、`main` の `/docs`）が新しい URL へ移動させる。`?src=` などの印は引き継がれる。
 
 ## SNS のプロフィールに置くリンク
 
@@ -9,12 +10,12 @@
 
 | SNS | リンク |
 |---|---|
-| TikTok | https://tetra2585.github.io/apps/?src=tiktok |
-| Instagram | https://tetra2585.github.io/apps/?src=instagram |
-| YouTube（チャンネルのリンク） | https://tetra2585.github.io/apps/?src=youtube |
-| X | https://tetra2585.github.io/apps/?src=x |
+| TikTok | https://tetra2585.com/apps/?src=tiktok |
+| Instagram | https://tetra2585.com/apps/?src=instagram |
+| YouTube（チャンネルのリンク） | https://tetra2585.com/apps/?src=youtube |
+| X | https://tetra2585.com/apps/?src=x |
 
-広告の誘導先には広告用の印を付ける（普段の投稿と分けて測るため）: `?src=igads`（Instagram 広告）、`fbads`（Facebook 広告）、`tiktokads`、`ytads`。Meta の広告は App Store のリンクを直接使えない（「アプリのインストール」が目的の広告だけ）ので、このページを誘導先にする。例: `https://tetra2585.github.io/apps/?src=igads&app=miveliq&lang=en`
+広告の誘導先には広告用の印を付ける（普段の投稿と分けて測るため）: `?src=igads`（Instagram 広告）、`fbads`（Facebook 広告）、`tiktokads`、`ytads`。Meta の広告は App Store のリンクを直接使えない（「アプリのインストール」が目的の広告だけ）ので、このページを誘導先にする。例: `https://tetra2585.com/apps/?src=igads&app=miveliq&lang=en`
 
 ほかのパラメータ: `?app=miveliq` でそのアプリを先頭に出し「動画で見たのは…」を表示、`?lang=ja|en` で言語を固定（なければ端末の言語。画面右上で切り替えも可）。
 

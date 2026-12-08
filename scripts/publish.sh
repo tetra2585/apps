@@ -1,20 +1,40 @@
 #!/bin/sh
-# 変更をコミットして GitHub に送る。GitHub Pages が数分で https://tetra2585.github.io/apps/ に反映する。
+# 変更を公開する。公開先は https://tetra2585.com/apps/ (リポジトリ tetra2585/tetra2585.com の apps/)。
 #   sh scripts/publish.sh "Add TOVIQU"
+# 1. このリポジトリ (元のファイル) をコミットして送る
+# 2. 公開用のファイルを handoff/site/apps/ へ写し、tetra2585.com のリポジトリをコミットして送る
+# 古い URL https://tetra2585.github.io/apps/ は docs/ の転送ページが新しい URL へ移動させる
 set -eu
 cd "$(dirname "$0")/.."
 msg="${1:-Update the app list}"
+site="handoff/site"
 # apps.json が壊れていると、ページにアプリが何も出なくなるので先に確かめる
 python3 -c "import json; d=json.load(open('apps.json')); assert d['apps'], 'apps.json にアプリがありません'"
 if grep -q '"TODO"' apps.json; then
   echo "apps.json に TODO が残っています。文章を書いてから公開してください" >&2
   exit 1
 fi
+if [ ! -d "$site/.git" ]; then
+  echo "$site がありません。git clone https://github.com/tetra2585/tetra2585.com.git $site を先に行ってください" >&2
+  exit 1
+fi
 git add -A
 if git diff --cached --quiet; then
-  echo "変更はありません"
+  echo "元のファイルに変更はありません"
+else
+  git commit -q -m "$msg"
+  git push -q origin main
+fi
+# 公開先を最新にしてから写す (GitHub 側でドメインの指定ファイルが書き換わることがある)
+git -C "$site" pull -q --rebase origin main
+mkdir -p "$site/apps"
+rsync -a --delete --exclude .DS_Store index.html apps.json "$site/apps/"
+rsync -a --delete --exclude .DS_Store assets icons "$site/apps/"
+git -C "$site" add -A apps
+if git -C "$site" diff --cached --quiet; then
+  echo "公開先に変更はありません"
   exit 0
 fi
-git commit -q -m "$msg"
-git push -q origin main
-echo "公開しました: https://tetra2585.github.io/apps/ (反映まで数分かかることがあります)"
+git -C "$site" commit -q -m "$msg"
+git -C "$site" push -q origin main
+echo "公開しました: https://tetra2585.com/apps/ (反映まで数分かかることがあります)"
