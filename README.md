@@ -2,6 +2,11 @@
 
 個人開発の iPhone アプリの一覧ページ。各 SNS のプロフィールのリンクに使う（LOVOW・Miveliq で共通）。
 公開先は https://tetra2585.com/apps/ 。このフォルダ（リポジトリ `tetra2585/apps`）が元のファイルで、`sh scripts/publish.sh` が公開用のファイルを `handoff/site/apps/`（リポジトリ `tetra2585/tetra2585.com` の手元の写し）へ写して送る。
+ページは 2 つに分かれている（2026-12 から）。
+
+- `index.html` → https://tetra2585.com/apps/ （路線の 02 の駅）: アプリの一覧。法人向けページ（01 の駅）と同じ、落ち着いた作り。文章は `apps.json` のものだけを出す。
+- `niko.html` → https://tetra2585.com/niko/ （03 の駅）: テトラニコの画面。下の「ページ本体」「テトラニコ」の説明（夜空、触れる iPhone、診断、ダンス、AR、写真、集計の `demo` 以降の項目）は、こちらのもの。画像とデータは `/apps/` のものを使う（`<base href="/apps/">`）。
+
 古い URL https://tetra2585.github.io/apps/ は、`docs/` の転送ページ（`tetra2585/apps` の GitHub Pages、`main` の `/docs`）が新しい URL へ移動させる。`?src=` などの印は引き継がれる。
 
 ## SNS のプロフィールに置くリンク

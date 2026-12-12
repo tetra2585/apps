@@ -1,5 +1,6 @@
 #!/bin/sh
 # 変更を公開する。公開先は https://tetra2585.com/apps/ (リポジトリ tetra2585/tetra2585.com の apps/)。
+# テトラニコの画面 niko.html は https://tetra2585.com/niko/ に出す (画像とデータは apps/ のものを使う)。
 #   sh scripts/publish.sh "Add TOVIQU"
 # 1. このリポジトリ (元のファイル) をコミットして送る
 # 2. 公開用のファイルを handoff/site/apps/ へ写し、tetra2585.com のリポジトリをコミットして送る
@@ -30,11 +31,13 @@ git -C "$site" pull -q --rebase origin main
 mkdir -p "$site/apps"
 rsync -a --delete --exclude .DS_Store index.html apps.json "$site/apps/"
 rsync -a --delete --exclude .DS_Store assets icons "$site/apps/"
-git -C "$site" add -A apps
+mkdir -p "$site/niko"
+cp niko.html "$site/niko/index.html"
+git -C "$site" add -A apps niko
 if git -C "$site" diff --cached --quiet; then
   echo "公開先に変更はありません"
   exit 0
 fi
 git -C "$site" commit -q -m "$msg"
 git -C "$site" push -q origin main
-echo "公開しました: https://tetra2585.com/apps/ (反映まで数分かかることがあります)"
+echo "公開しました: https://tetra2585.com/apps/ と https://tetra2585.com/niko/ (反映まで数分かかることがあります)"
