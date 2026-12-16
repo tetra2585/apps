@@ -1,0 +1,276 @@
+{
+ "id": "pashlo",
+ "name": "PASHLO",
+ "storeId": "6829155970",
+ "checked": "2026-12-16、バージョン 1.0.1",
+ "color": {
+  "accent": "#FFC94A",
+  "mist": "#FFF0C2",
+  "chip": "#FF9CC6"
+ },
+ "title": "PASHLO: the camera app that says \"Say cheese!\" | iPhone app",
+ "description": "PASHLO is an iPhone camera app that calls out \"Say cheese!\" and takes the photo just after the cue. It also keeps the video before and after the shot, so the moment becomes a little movie.",
+ "ogTitle": "PASHLO: the camera app that says \"Say cheese!\"",
+ "ogDescription": "An iPhone camera that calls out \"Say cheese!\", takes the photo just after the cue, and keeps the video before and after the shot.",
+ "og": {
+  "lines": [
+   "The camera that says",
+   "\"Say cheese!\""
+  ],
+  "chip": "Keeps the video before and after the shot"
+ },
+ "ldDescription": "PASHLO is an iPhone camera app that calls out \"Say cheese!\" and takes the photo just after the cue. It keeps up to 5 seconds of video before the shot and a bit after, so the moment becomes a short movie. Everything stays on the device and no account is needed. PASHLO Pro is available as a monthly plan with a 7-day free trial, or as a one-time purchase.",
+ "ld": {
+  "operatingSystem": "iOS 17.0 or later",
+  "category": "MultimediaApplication",
+  "version": "1.0.1",
+  "contentRating": "4+",
+  "languages": [
+   "en",
+   "ja"
+  ]
+ },
+ "hero": {
+  "h1": "The camera that says \"Say cheese!\" for you.",
+  "lead": "PASHLO is an iPhone camera app that calls out \"Say cheese!\" and takes the photo just after the cue. It also keeps the video before and after the shot, so the moment becomes a little movie.",
+  "fine": "For iPhone with iOS 17.0 or later. PASHLO Pro is optional: 7-day free trial (monthly plan), or a one-time purchase.",
+  "shot": "assets/pashlo-camera-en.jpg",
+  "shotAlt": "PASHLO camera screen during a series of shots, with the voice cue in progress",
+  "mascot": "assets/pashlo-mascot.png",
+  "mascotAlt": "Buddy, the PASHLO character",
+  "chip": "Voice cue first, then the shutter"
+ },
+ "howLead": "From the cue to a clip you can share.",
+ "steps": [
+  {
+   "img": "assets/pashlo-camera-en.jpg",
+   "alt": "Camera screen showing shot 1 of 5 while the voice cue plays",
+   "title": "Hear the cue",
+   "text": "PASHLO calls out \"Say cheese!\" so everyone is ready when the shutter fires. Take 1 to 10 shots in a row."
+  },
+  {
+   "img": "assets/pashlo-work-en.jpg",
+   "alt": "Result screen with three shots laid out as stacked instant photos",
+   "title": "Keep the moment around it",
+   "text": "PASHLO keeps up to 5 seconds of video before the shot, and a bit after. Choose from three looks: Freeze, Stack, and Behind the Scenes."
+  },
+  {
+   "img": "assets/pashlo-color-en.jpg",
+   "alt": "Finish screen with color looks and playback options",
+   "title": "Finish and save",
+   "text": "Add effects, doodles and stickers, then export in 9:16, 4:5, 1:1 or 16:9. Eyes closed? Re-pick a different instant from the video."
+  }
+ ],
+ "features": [
+  [
+   "Voice cue",
+   "A voice calls out so everyone is ready when the shutter fires."
+  ],
+  [
+   "Video around the shot",
+   "Keeps up to 5 seconds of video before the shot, and a bit after."
+  ],
+  [
+   "Three shooting modes",
+   "Normal, Rhythm (shutter on the beat) or Random (catch them off guard)."
+  ],
+  [
+   "Three looks",
+   "Freeze, Stack, and Behind the Scenes."
+  ],
+  [
+   "Re-pick the instant",
+   "If someone blinked, choose a different instant from the video."
+  ],
+  [
+   "Effects, doodles and stickers",
+   "Effects like Instant Photo, Comic, Neon and Time Hole, plus a finale with every shot."
+  ],
+  [
+   "Prompts and templates",
+   "Daily prompts and templates. Make your own prompt order and send it to friends."
+  ],
+  [
+   "Widget and Siri",
+   "A Home Screen widget, and Siri: \"Take a moment with PASHLO\"."
+  ]
+ ],
+ "privacy": [
+  "Everything stays on your device.",
+  "No account needed."
+ ],
+ "pricing": [
+  "PASHLO Pro is optional. It is available as a monthly plan or as a one-time purchase.",
+  "7-day free trial (monthly plan).",
+  "Pro unlocks up to 10 shots, My Voice cues, extra cue voices and templates, all effects, tempo match, high-quality export and watermark-free export.",
+  "Prices are shown on the App Store and in the app before you buy."
+ ],
+ "pricingNote": "The monthly plan renews automatically unless canceled at least 24 hours before the end of the trial or current period. Payment is charged to your Apple ID. Manage or cancel in Settings → your name → Subscriptions.",
+ "faq": [
+  [
+   "What is PASHLO?",
+   "PASHLO is an iPhone camera app that calls out \"Say cheese!\" and takes the photo just after the cue. It also keeps the video before and after the shot, so the moment becomes a little movie."
+  ],
+  [
+   "How is it different from the regular camera?",
+   "PASHLO gives a voice cue before the shutter, and it keeps up to 5 seconds of video before the shot and a bit after. If someone closed their eyes, you can re-pick a different instant from the video."
+  ],
+  [
+   "Are my photos uploaded?",
+   "No. Everything stays on your device, and no account is needed."
+  ],
+  [
+   "Can I make clips for social media?",
+   "Yes. You can export in 9:16, 4:5, 1:1 or 16:9, and match the photo changes to the BPM of the song you will add on social media."
+  ],
+  [
+   "What does PASHLO Pro add?",
+   "Pro unlocks up to 10 shots, My Voice cues, extra cue voices and templates, all effects, tempo match, high-quality export and watermark-free export. It is available as a monthly plan with a 7-day free trial, or as a one-time purchase."
+  ],
+  [
+   "How do I cancel the monthly plan?",
+   "Open Settings, tap your name, then Subscriptions. The monthly plan renews automatically unless canceled at least 24 hours before the end of the trial or current period."
+  ],
+  [
+   "Which iPhones are supported?",
+   "PASHLO requires iOS 17.0 or later. The app is available in English and Japanese."
+  ]
+ ],
+ "last": {
+  "title": "Let the app say \"Say cheese!\"",
+  "lead": "Put your iPhone down, get in the photo, and let PASHLO call the shot.",
+  "fine": "PASHLO Pro is optional: 7-day free trial (monthly plan), or a one-time purchase."
+ },
+ "links": {
+  "support": "https://tetra2585.github.io/pashlo-legal/support/",
+  "privacy": "https://tetra2585.github.io/pashlo-legal/privacy/",
+  "terms": "https://tetra2585.github.io/pashlo-legal/terms/"
+ },
+ "footNote": "PASHLO is made by KEISUKE TOMONAGA (tetra2585), an indie developer.",
+ "ja": {
+  "title": "PASHLO（パシュロ）: 「はい、チーズ！」はアプリが言うカメラ | iPhone アプリ",
+  "description": "PASHLO は、アプリが「はーい、チーズ！」と声をかけて、合図のすぐあとにシャッターを切る iPhone のカメラアプリです。撮る前後の動画も残るので、その一瞬が短いムービーになります。",
+  "ogTitle": "PASHLO: 「はい、チーズ！」はアプリが言うカメラ",
+  "ogDescription": "アプリが「はーい、チーズ！」と声をかけ、合図のすぐあとに撮影。撮る前後の動画も残す iPhone のカメラアプリ。",
+  "og": {
+   "lines": [
+    "「はい、チーズ！」は",
+    "アプリが言う。"
+   ],
+   "chip": "撮る前後の動画も、いっしょに残す"
+  },
+  "ldDescription": "PASHLO は、アプリが「はーい、チーズ！」と声をかけて、合図のすぐあとにシャッターを切る iPhone のカメラアプリです。撮る前の動画を最大5秒と、撮ったあとの少しの動画を残すので、その一瞬が短いムービーになります。データはすべて端末の中に残り、アカウントは不要です。PASHLO Pro は、7日間の無料トライアルが付いた月額プランか、買い切りで購入できます。",
+  "hero": {
+   "h1": "「はい、チーズ！」は、アプリが言う。",
+   "lead": "PASHLO は、アプリが「はーい、チーズ！」と声をかけて、合図のすぐあとにシャッターを切る iPhone のカメラアプリです。撮る前後の動画も残るので、その一瞬が短いムービーになります。",
+   "fine": "iOS 17.0 以降の iPhone に対応。PASHLO Pro は任意です。7日間の無料トライアル（月額プラン）か、買い切りを選べます。",
+   "shot": "assets/pashlo-camera-ja.jpg",
+   "shotAlt": "PASHLO のカメラ画面。連続撮影の途中で、声の合図が画面に出ている",
+   "mascot": "assets/pashlo-mascot.png",
+   "mascotAlt": "PASHLO のキャラクター、バディ",
+   "chip": "声の合図のあとに、シャッター"
+  },
+  "howLead": "合図から、シェアできる1本まで。",
+  "steps": [
+   {
+    "img": "assets/pashlo-camera-ja.jpg",
+    "alt": "声の合図が吹き出しで出ているカメラ画面",
+    "title": "合図を聞く",
+    "text": "PASHLO が「はーい、チーズ！」と声をかけるので、全員がそろってからシャッターが切れます。1枚から10枚まで続けて撮れます。"
+   },
+   {
+    "img": "assets/pashlo-work-ja.jpg",
+    "alt": "3枚の写真がインスタント写真のように重なった仕上がりの画面",
+    "title": "前後の動きも残す",
+    "text": "撮る前の動画を最大5秒と、撮ったあとの少しの動画を残します。見せ方は「止まる」「残る」「舞台裏」の3つから選べます。"
+   },
+   {
+    "img": "assets/pashlo-color-ja.jpg",
+    "alt": "色味と再生の設定が並んだ仕上げの画面",
+    "title": "仕上げて保存",
+    "text": "演出、落書き、ステッカーを足して、9:16・4:5・1:1・16:9 で書き出せます。目をつぶっていたら、動画の中から別の瞬間を選び直せます。"
+   }
+  ],
+  "features": [
+   [
+    "声の合図",
+    "声をかけるので、全員がそろってからシャッターが切れます。"
+   ],
+   [
+    "撮る前後の動画",
+    "撮る前の動画を最大5秒と、撮ったあとの少しの動画を残します。"
+   ],
+   [
+    "3つの撮影モード",
+    "通常、リズム（拍に合わせてシャッター）、ランダム（不意打ちで撮る）。"
+   ],
+   [
+    "3つの見せ方",
+    "「止まる」「残る」「舞台裏」。"
+   ],
+   [
+    "瞬間を選び直す",
+    "目をつぶった人がいたら、動画の中から別の瞬間を選べます。"
+   ],
+   [
+    "演出・落書き・ステッカー",
+    "インスタント写真、コミック、ネオン、タイムホールなどの演出。最後に全部の写真を集めて見せることもできます。"
+   ],
+   [
+    "お題とテンプレート",
+    "毎日のお題とテンプレート。お題の順番を自分で作って、友だちに送れます。"
+   ],
+   [
+    "ウィジェットと Siri",
+    "ホーム画面のウィジェットと、Siri からの撮影に対応しています。"
+   ]
+  ],
+  "privacy": [
+   "データはすべて端末の中に残ります。",
+   "アカウントは不要です。"
+  ],
+  "pricing": [
+   "PASHLO Pro は任意です。月額プランか、買い切りで購入できます。",
+   "7日間の無料トライアル（月額プラン）があります。",
+   "Pro では、最大10枚の連続撮影、自分の声の合図、追加の合図の声とテンプレート、すべての演出、テンポ合わせ、高画質の書き出し、透かしなしの書き出しが使えます。",
+   "金額は、購入の前に App Store とアプリの中で確認できます。"
+  ],
+  "pricingNote": "月額プランは、トライアルまたはいまの期間が終わる24時間前までに解約しないかぎり、自動で更新されます。代金は Apple ID に請求されます。管理や解約は、「設定」→ 自分の名前 →「サブスクリプション」から行えます。",
+  "faq": [
+   [
+    "PASHLO とは何ですか？",
+    "PASHLO は、アプリが「はーい、チーズ！」と声をかけて、合図のすぐあとにシャッターを切る iPhone のカメラアプリです。撮る前後の動画も残るので、その一瞬が短いムービーになります。"
+   ],
+   [
+    "ふつうのカメラと何が違いますか？",
+    "シャッターの前に声の合図があります。また、撮る前の動画を最大5秒と、撮ったあとの少しの動画を残します。目をつぶった人がいたら、動画の中から別の瞬間を選び直せます。"
+   ],
+   [
+    "写真はどこかに送られますか？",
+    "いいえ。データはすべて端末の中に残ります。アカウントも不要です。"
+   ],
+   [
+    "SNS 用の動画は作れますか？",
+    "はい。9:16・4:5・1:1・16:9 で書き出せます。SNS で付ける曲の BPM に、写真の切り替わりを合わせることもできます。"
+   ],
+   [
+    "PASHLO Pro では何が増えますか？",
+    "最大10枚の連続撮影、自分の声の合図、追加の合図の声とテンプレート、すべての演出、テンポ合わせ、高画質の書き出し、透かしなしの書き出しが使えます。7日間の無料トライアルが付いた月額プランか、買い切りで購入できます。"
+   ],
+   [
+    "月額プランを解約するには？",
+    "「設定」を開き、自分の名前をタップして「サブスクリプション」を選びます。月額プランは、トライアルまたはいまの期間が終わる24時間前までに解約しないかぎり、自動で更新されます。"
+   ],
+   [
+    "どの iPhone で使えますか？",
+    "PASHLO は iOS 17.0 以降が必要です。日本語と英語に対応しています。"
+   ]
+  ],
+  "last": {
+   "title": "「はい、チーズ！」は、アプリにまかせる",
+   "lead": "iPhone を置いて、自分も写真に入りましょう。合図は PASHLO が出します。",
+   "fine": "PASHLO Pro は任意です。7日間の無料トライアル（月額プラン）か、買い切りを選べます。"
+  },
+  "footNote": "PASHLO は KEISUKE TOMONAGA（tetra2585）が個人で開発しています。"
+ }
+}

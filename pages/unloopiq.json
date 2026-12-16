@@ -1,0 +1,309 @@
+{
+ "id": "unloopiq",
+ "name": "UNLOOPIQ",
+ "storeId": "6843449904",
+ "checked": "2026-12-16、バージョン 1.0.0",
+ "color": {
+  "accent": "#5CC8E8",
+  "mist": "#E6E1F7",
+  "chip": "#C6B9EC"
+ },
+ "title": "UNLOOPIQ: short resets for a song stuck in your head | iPhone app",
+ "description": "UNLOOPIQ is an iPhone app for when a song keeps playing in your head. It offers short, quiet tasks that help you shift your attention and get back to what you were doing. No account, no ads.",
+ "ogTitle": "UNLOOPIQ: short resets for a song stuck in your head",
+ "ogDescription": "An iPhone app with short, quiet tasks that help you shift your attention when a song keeps playing in your head.",
+ "og": {
+  "lines": [
+   "Song stuck in",
+   "your head?"
+  ],
+  "chip": "A one-minute reset, one tap to start"
+ },
+ "ldDescription": "UNLOOPIQ is an iPhone app for when a song keeps playing over and over in your head (an earworm). It offers short, quiet tasks, such as word and memory puzzles and breathing, that help you shift your attention and get back to what you were doing. Records stay on the device, with no account, no ads and no analytics. It supports everyday coping and does not diagnose or treat any condition.",
+ "ld": {
+  "operatingSystem": "iOS 16.4 or later",
+  "category": "HealthApplication",
+  "version": "1.0.0",
+  "contentRating": "9+",
+  "languages": [
+   "en",
+   "ja"
+  ]
+ },
+ "hero": {
+  "h1": "A song stuck in your head? Try a one-minute reset.",
+  "lead": "UNLOOPIQ is an iPhone app for when a song keeps playing over and over in your head. It offers short, quiet tasks that help you shift your attention and get back to what you were doing.",
+  "fine": "For iPhone with iOS 16.4 or later. The one-minute Quick course needs no purchase, no sign-up and no setup.",
+  "shot": "assets/unloopiq-home-en.jpg",
+  "shotAlt": "UNLOOPIQ home screen with the button Start a reset and the courses Quick, Standard, Night and Silent",
+  "mascot": "assets/unloopiq-mascot.png",
+  "mascotAlt": "Ril, the UNLOOPIQ character",
+  "deal": [
+   [
+    "1 tap",
+    "to start"
+   ],
+   [
+    "1 min",
+    "Quick course"
+   ]
+  ]
+ },
+ "howLead": "Open the app and you are three steps from done.",
+ "steps": [
+  {
+   "img": "assets/unloopiq-home-en.jpg",
+   "alt": "Home screen with a large Start a reset button",
+   "title": "Tap \"Reset now\"",
+   "text": "The one-minute Quick course starts right away, with no sign-up and no setup."
+  },
+  {
+   "img": "assets/unloopiq-task-en.jpg",
+   "alt": "A word task asking what a word says backwards, with four choices and a timer",
+   "title": "Do a short task",
+   "text": "Word and memory puzzles, mental math, reading, breathing or calm ambient sound. Each task gives your attention somewhere else to go."
+  },
+  {
+   "img": "assets/unloopiq-result-en.jpg",
+   "alt": "End of session screen where recording a result is optional",
+   "title": "Note how it went, or skip",
+   "text": "After a reset you can record how it went, or go back without answering. Records are kept only on your device."
+  }
+ ],
+ "features": [
+  [
+   "One tap to start",
+   "Open the app and tap \"Reset now\"."
+  ],
+  [
+   "15 short programs",
+   "Word and memory puzzles, mental math, reading and short stories."
+  ],
+  [
+   "Breathing and sound",
+   "Breathing, grounding in your senses, and calm ambient sound."
+  ],
+  [
+   "Letting the music be",
+   "A program for letting the song be, without trying to push it out."
+  ],
+  [
+   "Silent options",
+   "Tasks without sound for public places."
+  ],
+  [
+   "Low-light mode",
+   "A darker screen for bedtime."
+  ],
+  [
+   "Records on your device",
+   "Suggestions are calculated on your device too."
+  ],
+  [
+   "English and Japanese",
+   "The app is available in both languages."
+  ]
+ ],
+ "privacy": [
+  "Records are kept only on your device.",
+  "Suggestions are calculated on your device.",
+  "No account, no ads, no analytics."
+ ],
+ "pricing": [
+  "The Quick course, two core programs and the acceptance reset need no purchase.",
+  "Pro is a one-time purchase. It unlocks all 15 programs, the fixed courses and custom courses.",
+  "Plus is a subscription. It adds personal courses, detailed insights and new content packs.",
+  "Prices are shown on the App Store and in the app before you buy."
+ ],
+ "pricingNote": "Purchases are charged to your Apple ID. Manage or cancel a subscription in iPhone Settings → Apple ID → Subscriptions.",
+ "faq": [
+  [
+   "What is UNLOOPIQ?",
+   "UNLOOPIQ is an iPhone app for when a song keeps playing over and over in your head. It offers short, quiet tasks that help you shift your attention and get back to what you were doing."
+  ],
+  [
+   "Will it make the song stop?",
+   "UNLOOPIQ does not promise that. It supports everyday coping by giving your attention somewhere else to go, and results vary from person to person."
+  ],
+  [
+   "How long does a reset take?",
+   "The Quick course takes one minute. It starts with one tap, with no sign-up and no setup."
+  ],
+  [
+   "Can I use it in public or at night?",
+   "Yes. There are silent options for public places and a low-light mode for bedtime."
+  ],
+  [
+   "Is my data collected?",
+   "Records are kept only on your device, and suggestions are calculated on your device too. There is no account, no ads and no analytics."
+  ],
+  [
+   "What do Pro and Plus add?",
+   "Pro is a one-time purchase that unlocks all 15 programs, the fixed courses and custom courses. Plus is a subscription that adds personal courses, detailed insights and new content packs. The Quick course, two core programs and the acceptance reset need no purchase."
+  ],
+  [
+   "Is UNLOOPIQ a medical app?",
+   "No. UNLOOPIQ does not diagnose or treat any condition. If an earworm affects your sleep or daily life for a long time, please talk to a medical professional."
+  ],
+  [
+   "Which iPhones are supported?",
+   "UNLOOPIQ is made for iPhone and requires iOS 16.4 or later. The app is available in English and Japanese."
+  ]
+ ],
+ "last": {
+  "title": "Try a one-minute reset",
+  "lead": "Next time a song will not leave your head, open UNLOOPIQ and tap \"Reset now\".",
+  "fine": "The one-minute Quick course needs no purchase, no sign-up and no setup."
+ },
+ "links": {
+  "support": "https://tetra2585.github.io/unloopiq-legal/support/",
+  "privacy": "https://tetra2585.github.io/unloopiq-legal/en/privacy/",
+  "terms": "https://tetra2585.github.io/unloopiq-legal/en/terms/"
+ },
+ "footNote": "UNLOOPIQ supports everyday coping. It does not diagnose or treat any condition, and results vary from person to person. If an earworm affects your sleep or daily life for a long time, please talk to a medical professional. UNLOOPIQ is made by KEISUKE TOMONAGA (tetra2585), an indie developer.",
+ "ja": {
+  "title": "UNLOOPIQ（アンループイック）: 頭の中で曲がくり返すときの、短いリセット | iPhone アプリ",
+  "description": "UNLOOPIQ は、頭の中で曲がくり返して気になるときのための iPhone アプリです。短くて静かな課題で、注意を切り替えて、していたことに戻るのを手伝います。アカウントも広告もありません。",
+  "ogTitle": "UNLOOPIQ: 頭の中で曲がくり返すときの、短いリセット",
+  "ogDescription": "頭の中で曲がくり返して気になるときに。短くて静かな課題で、注意を切り替えるのを手伝う iPhone アプリ。",
+  "og": {
+   "lines": [
+    "頭の中で、曲が",
+    "くり返すときに。"
+   ],
+   "chip": "1タップで始まる、1分のリセット"
+  },
+  "ldDescription": "UNLOOPIQ は、頭の中で同じ曲が何度もくり返すとき（イヤーワーム）のための iPhone アプリです。言葉や記憶のパズル、呼吸などの短くて静かな課題で、注意を切り替えて、していたことに戻るのを手伝います。記録は端末の中に残り、アカウント、広告、アナリティクスはありません。日常の対処を支えるもので、病気の診断や治療をするものではありません。",
+  "hero": {
+   "h1": "頭の中の曲が気になるときに。1分のリセット。",
+   "lead": "UNLOOPIQ は、頭の中で同じ曲が何度もくり返して気になるときのための iPhone アプリです。短くて静かな課題で、注意を切り替えて、していたことに戻るのを手伝います。",
+   "fine": "iOS 16.4 以降の iPhone に対応。1分のクイックコースは、購入も登録も設定もなしで使えます。",
+   "shot": "assets/unloopiq-home-ja.jpg",
+   "shotAlt": "UNLOOPIQ のホーム画面。「リセットを開始」のボタンと、クイック・スタンダード・ナイト・サイレントのコースがある",
+   "mascot": "assets/unloopiq-mascot.png",
+   "mascotAlt": "UNLOOPIQ のキャラクター、リル",
+   "deal": [
+    [
+     "1タップ",
+     "で始まる"
+    ],
+    [
+     "1分",
+     "クイックコース"
+    ]
+   ]
+  },
+  "howLead": "アプリを開いたら、3ステップで終わります。",
+  "steps": [
+   {
+    "img": "assets/unloopiq-home-ja.jpg",
+    "alt": "大きな「リセットを開始」ボタンがあるホーム画面",
+    "title": "「リセットを開始」をタップ",
+    "text": "1分のクイックコースがすぐに始まります。登録も設定もいりません。"
+   },
+   {
+    "img": "assets/unloopiq-task-ja.jpg",
+    "alt": "言葉の課題。4つの選択肢と残り時間が出ている",
+    "title": "短い課題をする",
+    "text": "言葉や記憶のパズル、暗算、読むこと、呼吸、落ち着いた環境音。どの課題も、注意の向け先をつくります。"
+   },
+   {
+    "img": "assets/unloopiq-result-ja.jpg",
+    "alt": "終わりの画面。結果の記録は任意",
+    "title": "結果を記録する。しなくてもいい",
+    "text": "リセットのあと、どうだったかを記録できます。答えずに戻ることもできます。記録は端末の中だけに残ります。"
+   }
+  ],
+  "features": [
+   [
+    "1タップで始まる",
+    "アプリを開いて「リセットを開始」をタップするだけです。"
+   ],
+   [
+    "15の短いプログラム",
+    "言葉や記憶のパズル、暗算、読むこと、短い物語。"
+   ],
+   [
+    "呼吸と音",
+    "呼吸、五感に注意を向ける課題、落ち着いた環境音。"
+   ],
+   [
+    "曲をそのままにしておく",
+    "追い出そうとせず、曲をそのままにしておくためのプログラム。"
+   ],
+   [
+    "音なしで使える",
+    "人のいる場所で使える、音の出ない課題があります。"
+   ],
+   [
+    "暗い画面のモード",
+    "寝る前に使いやすい、暗めの画面にできます。"
+   ],
+   [
+    "記録は端末の中",
+    "おすすめの計算も、端末の中で行います。"
+   ],
+   [
+    "日本語と英語",
+    "アプリは両方の言語に対応しています。"
+   ]
+  ],
+  "privacy": [
+   "記録は端末の中だけに残ります。",
+   "おすすめは端末の中で計算します。",
+   "アカウント、広告、アナリティクスはありません。"
+  ],
+  "pricing": [
+   "クイックコース、基本の2つのプログラム、「曲をそのままにしておく」リセットは、購入なしで使えます。",
+   "Pro は買い切りです。15のプログラムすべて、決まったコース、自分で組むコースが使えます。",
+   "Plus はサブスクリプションです。あなたに合わせたコース、くわしい分析、新しいコンテンツパックが加わります。",
+   "金額は、購入の前に App Store とアプリの中で確認できます。"
+  ],
+  "pricingNote": "購入の代金は Apple ID に請求されます。サブスクリプションの管理や解約は、iPhone の「設定」→ Apple ID →「サブスクリプション」から行えます。",
+  "faq": [
+   [
+    "UNLOOPIQ とは何ですか？",
+    "UNLOOPIQ は、頭の中で同じ曲が何度もくり返して気になるときのための iPhone アプリです。短くて静かな課題で、注意を切り替えて、していたことに戻るのを手伝います。"
+   ],
+   [
+    "曲は止まりますか？",
+    "止まるとはお約束しません。UNLOOPIQ は、注意の向け先をつくることで、日常の対処を支えるものです。感じ方には個人差があります。"
+   ],
+   [
+    "リセットにはどのくらいかかりますか？",
+    "クイックコースは1分です。1タップで始まり、登録も設定もいりません。"
+   ],
+   [
+    "人のいる場所や夜でも使えますか？",
+    "はい。人のいる場所で使える音の出ない課題と、寝る前に使いやすい暗い画面のモードがあります。"
+   ],
+   [
+    "データは集められますか？",
+    "記録は端末の中だけに残り、おすすめも端末の中で計算します。アカウント、広告、アナリティクスはありません。"
+   ],
+   [
+    "Pro と Plus では何が増えますか？",
+    "Pro は買い切りで、15のプログラムすべて、決まったコース、自分で組むコースが使えます。Plus はサブスクリプションで、あなたに合わせたコース、くわしい分析、新しいコンテンツパックが加わります。クイックコース、基本の2つのプログラム、「曲をそのままにしておく」リセットは、購入なしで使えます。"
+   ],
+   [
+    "UNLOOPIQ は医療のアプリですか？",
+    "いいえ。UNLOOPIQ は、病気の診断や治療をするものではありません。頭の中の曲が、長いあいだ睡眠や生活にひびいているときは、医療の専門家に相談してください。"
+   ],
+   [
+    "どの iPhone で使えますか？",
+    "UNLOOPIQ は iPhone 用のアプリで、iOS 16.4 以降が必要です。日本語と英語に対応しています。"
+   ]
+  ],
+  "last": {
+   "title": "1分のリセットを、ためしてみる",
+   "lead": "次に曲が頭から離れないときは、UNLOOPIQ を開いて「リセットを開始」をタップしてください。",
+   "fine": "1分のクイックコースは、購入も登録も設定もなしで使えます。"
+  },
+  "links": {
+   "support": "https://tetra2585.github.io/unloopiq-legal/support/",
+   "privacy": "https://tetra2585.github.io/unloopiq-legal/privacy/",
+   "terms": "https://tetra2585.github.io/unloopiq-legal/terms/"
+  },
+  "footNote": "UNLOOPIQ は、日常の対処を支えるものです。病気の診断や治療をするものではなく、感じ方には個人差があります。頭の中の曲が、長いあいだ睡眠や生活にひびいているときは、医療の専門家に相談してください。UNLOOPIQ は KEISUKE TOMONAGA（tetra2585）が個人で開発しています。"
+ }
+}

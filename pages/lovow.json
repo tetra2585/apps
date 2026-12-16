@@ -1,0 +1,281 @@
+{
+ "id": "lovow",
+ "name": "LOVOW",
+ "storeId": "6818636846",
+ "checked": "2026-12-16、バージョン 1.2.0",
+ "color": {
+  "accent": "#8FE3D0",
+  "mist": "#E2F7F1",
+  "chip": "#C9BEFF"
+ },
+ "title": "LOVOW: turn your love into small actions | iPhone app for couples",
+ "description": "LOVOW is an iPhone app for people who care about someone and want it to show. Decide one small thing to do for them, like making coffee or saying thank you, do it, and keep the moment as a Memory.",
+ "ogTitle": "LOVOW: turn your love into small actions",
+ "ogDescription": "An iPhone app that turns caring into small, real actions: decide what you will do for them, do it, and keep the moment as a Memory.",
+ "og": {
+  "lines": [
+   "Turn your love",
+   "into small actions."
+  ],
+  "chip": "Declare > Do > Remember"
+ },
+ "ldDescription": "LOVOW is an iPhone app that turns caring about someone into small, real actions. You decide what you will do for them, such as making coffee or saying thank you, do it, and keep the moment as a Memory. It works on your own or together with a partner. Everything is saved on the device first, with backup when you sign in. Premium is optional.",
+ "ld": {
+  "operatingSystem": "iOS 16.4 or later",
+  "category": "LifestyleApplication",
+  "version": "1.2.0",
+  "contentRating": "4+"
+ },
+ "hero": {
+  "h1": "You care about them. LOVOW helps it show.",
+  "lead": "LOVOW is an iPhone app that turns the feeling of caring about someone into small, real actions. Decide what you will do for them, like \"Make them coffee\" or \"Say thank you\", do it, and keep the moment as a Memory.",
+  "fine": "For iPhone with iOS 16.4 or later. Premium is optional.",
+  "shot": "assets/lovow-home-en.jpg",
+  "shotAlt": "LOVOW home screen with today's promises: Make coffee and Say thank you",
+  "mascot": "assets/fuwari.png",
+  "mascotAlt": "Fuwari, the LOVOW character",
+  "chip": "Declare → Do → Remember"
+ },
+ "howLead": "Three steps for each small promise.",
+ "steps": [
+  {
+   "img": "assets/lovow-home-en.jpg",
+   "alt": "Home screen listing today's promises and a countdown to an anniversary",
+   "title": "Declare",
+   "text": "Decide what you will do for them. \"Make them coffee.\" \"Say thank you.\" A promise can be just for you, a surprise, or something to do together."
+  },
+  {
+   "img": "assets/lovow-done-en.jpg",
+   "alt": "Done screen after completing the promise Make coffee",
+   "title": "Do",
+   "text": "Do it, then mark it done. You can note how they looked or how it felt while it is fresh."
+  },
+  {
+   "img": "assets/lovow-calendar-en.jpg",
+   "alt": "Calendar with hearts on the days a promise was kept",
+   "title": "Remember",
+   "text": "Each action becomes a Memory. Look back on your year with the calendar and your Story."
+  }
+ ],
+ "features": [
+  [
+   "Promises just for you",
+   "Your partner cannot even see that they exist."
+  ],
+  [
+   "Surprises",
+   "Hidden until you deliver them."
+  ],
+  [
+   "Things to do together",
+   "They start once your partner says \"Let's do it\"."
+  ],
+  [
+   "Wishes",
+   "Gently share what would make you happy."
+  ],
+  [
+   "Thank-yous you have not said",
+   "Save them up, and deliver them."
+  ],
+  [
+   "Rituals, Promise Jar and Open When",
+   "Little rituals for two, a jar for your \"someday, together\"s, and promises for when the time comes."
+  ],
+  [
+   "Promise Capsule and Time Letter",
+   "Write to your future self or to your partner."
+  ],
+  [
+   "Anniversaries and a widget",
+   "An anniversary countdown with a card on the day, and a Home Screen widget with today's promises and your days together."
+  ]
+ ],
+ "privacy": [
+  "Everything is saved on your device first, with backup when you sign in.",
+  "Analytics never include what you write or your partner's name.",
+  "Promises just for you stay hidden from your partner, and surprises stay hidden until you deliver them."
+ ],
+ "pricing": [
+  "LOVOW can be used without Premium. Premium is optional.",
+  "Without Premium, you can try up to 3 photos in your Memories and 1 Time Letter.",
+  "Premium adds your whole story, photos in Memories, Time Letters, unlimited Rituals, Monthly and Yearly Story, an anniversary album, theme colors and every stationery design.",
+  "The first person you connected with can use Premium too.",
+  "Prices are shown on the App Store and in the app before you buy."
+ ],
+ "pricingNote": "Purchases are charged to your Apple ID.",
+ "faq": [
+  [
+   "What is LOVOW?",
+   "LOVOW is an iPhone app that turns caring about someone into small, real actions. You decide what you will do for them, do it, and keep the moment as a Memory."
+  ],
+  [
+   "Can I use LOVOW on my own?",
+   "Yes. You can make promises just for you. Your partner cannot even see that they exist."
+  ],
+  [
+   "How do my partner and I connect?",
+   "Your partner can enter your invite code right after the first-time walkthrough. Things to do together start once they say \"Let's do it\"."
+  ],
+  [
+   "Can my partner see everything I write?",
+   "No. Promises just for you are not visible to your partner, and surprises stay hidden until you deliver them."
+  ],
+  [
+   "Where is my data saved?",
+   "Everything is saved on your device first, with backup when you sign in. Analytics never include what you write or your partner's name."
+  ],
+  [
+   "Is Premium required?",
+   "No. Premium is optional. If you buy it, the first person you connected with can use Premium too."
+  ],
+  [
+   "Which iPhones are supported?",
+   "LOVOW is made for iPhone and requires iOS 16.4 or later."
+  ]
+ ],
+ "last": {
+  "title": "Start with one small promise",
+  "lead": "Pick one thing you can do for them today. Then do it.",
+  "fine": "For iPhone with iOS 16.4 or later. Premium is optional."
+ },
+ "links": {
+  "support": "https://tetra2585.github.io/lovow-legal/",
+  "privacy": "https://tetra2585.github.io/lovow-legal/privacy/en/",
+  "terms": "https://tetra2585.github.io/lovow-legal/terms/en/"
+ },
+ "footNote": "LOVOW is made by KEISUKE TOMONAGA (tetra2585), an indie developer.",
+ "ja": {
+  "title": "LOVOW（ラボウ）: 大切な人への気持ちを、小さな行動に | ふたりの約束 iPhone アプリ",
+  "description": "LOVOW は、大切な人への気持ちを小さな行動に変える iPhone アプリです。「コーヒーを淹れる」「ありがとうを伝える」など、相手のためにすることを先に決めて、実行して、その瞬間を Memory として残します。",
+  "ogTitle": "LOVOW: 大切な人への気持ちを、小さな行動に",
+  "ogDescription": "相手のためにすることを先に宣言して、実行して、その瞬間を Memory として残す iPhone アプリ。",
+  "og": {
+   "lines": [
+    "大切な人への",
+    "気持ちを、行動に。"
+   ],
+   "chip": "宣言する ＞ やる ＞ 残す"
+  },
+  "ldDescription": "LOVOW は、大切な人への気持ちを小さな行動に変える iPhone アプリです。「コーヒーを淹れる」「ありがとうを伝える」など、相手のためにすることを決めて、実行して、その瞬間を Memory として残します。ひとりでも、パートナーと一緒でも使えます。データはまず端末に保存され、サインインするとバックアップされます。Premium は任意です。",
+  "hero": {
+   "h1": "大切な人への気持ちを、行動に。",
+   "lead": "LOVOW は、大切に思う気持ちを「小さな行動」に変える iPhone アプリです。「コーヒーを淹れる」「ありがとうを伝える」など、相手のためにすることを先に決めます。実行したら、その瞬間を Memory として残せます。",
+   "fine": "iOS 16.4 以降の iPhone に対応。Premium は任意です。",
+   "shot": "assets/lovow-home-ja.jpg",
+   "shotAlt": "LOVOW のホーム画面。今日の約束「コーヒーを淹れる」「ありがとうを伝える」が並んでいる",
+   "mascot": "assets/fuwari.png",
+   "mascotAlt": "LOVOW のキャラクター、フワリ",
+   "chip": "宣言する → やる → 残す"
+  },
+  "howLead": "小さな約束ひとつにつき、3ステップです。",
+  "steps": [
+   {
+    "img": "assets/lovow-home-ja.jpg",
+    "alt": "今日の約束と、記念日までの日数が出ているホーム画面",
+    "title": "宣言する",
+    "text": "相手のためにすることを決めます。「コーヒーを淹れる」「ありがとうを伝える」。約束は、自分だけのもの、サプライズ、ふたりで一緒にするもの、から選べます。"
+   },
+   {
+    "img": "assets/lovow-done-ja.jpg",
+    "alt": "「コーヒーを淹れる」をやり終えたあとの画面",
+    "title": "やる",
+    "text": "実行したら、できたことを記録します。相手がどんな顔をしていたか、どんな気持ちだったかを、覚えているうちに書き残せます。"
+   },
+   {
+    "img": "assets/lovow-calendar-ja.jpg",
+    "alt": "約束を守った日にハートが付いたカレンダー",
+    "title": "残す",
+    "text": "ひとつひとつの行動が Memory になります。カレンダーと Story で、1年をふりかえれます。"
+   }
+  ],
+  "features": [
+   [
+    "自分だけの約束",
+    "パートナーからは、あることさえ見えません。"
+   ],
+   [
+    "サプライズ",
+    "届けるまで、相手には見えません。"
+   ],
+   [
+    "ふたりで一緒にすること",
+    "相手が「やろう」と答えると始まります。"
+   ],
+   [
+    "してほしいこと",
+    "うれしいことを、やわらかく伝えられます。"
+   ],
+   [
+    "言えなかった「ありがとう」",
+    "ためておいて、あとで届けられます。"
+   ],
+   [
+    "Ritual・Promise Jar・Open When",
+    "ふたりの小さな習慣、「いつか一緒に」を入れておくびん、その時が来たら開く約束。"
+   ],
+   [
+    "Promise Capsule と Time Letter",
+    "未来の自分やパートナーに宛てて書けます。"
+   ],
+   [
+    "記念日とウィジェット",
+    "記念日までのカウントダウンと当日のカード。ホーム画面のウィジェットには、今日の約束と一緒にいる日数が出ます。"
+   ]
+  ],
+  "privacy": [
+   "データはまず端末に保存されます。サインインするとバックアップされます。",
+   "利用状況の分析に、あなたが書いた内容やパートナーの名前は含まれません。",
+   "自分だけの約束はパートナーに見えません。サプライズも、届けるまで見えません。"
+  ],
+  "pricing": [
+   "LOVOW は Premium なしでも使えます。Premium は任意です。",
+   "Premium なしでは、Memory の写真を3枚まで、Time Letter を1通まで試せます。",
+   "Premium では、ふたりの Story 全体、Memory の写真、Time Letter、回数に上限のない Ritual、月と年の Story、記念日のアルバム、テーマカラー、すべての便せんが使えます。",
+   "最初につながった相手も、Premium を使えます。",
+   "金額は、購入の前に App Store とアプリの中で確認できます。"
+  ],
+  "pricingNote": "購入の代金は Apple ID に請求されます。",
+  "faq": [
+   [
+    "LOVOW とは何ですか？",
+    "LOVOW は、大切な人への気持ちを小さな行動に変える iPhone アプリです。相手のためにすることを決めて、実行して、その瞬間を Memory として残します。"
+   ],
+   [
+    "ひとりでも使えますか？",
+    "はい。自分だけの約束を作れます。パートナーからは、あることさえ見えません。"
+   ],
+   [
+    "パートナーとは、どうやってつながりますか？",
+    "パートナーが、最初の案内のすぐあとに、あなたの招待コードを入力します。ふたりで一緒にすることは、相手が「やろう」と答えると始まります。"
+   ],
+   [
+    "書いたことは、すべてパートナーに見えますか？",
+    "いいえ。自分だけの約束はパートナーに見えません。サプライズも、届けるまで見えません。"
+   ],
+   [
+    "データはどこに保存されますか？",
+    "まず端末に保存され、サインインするとバックアップされます。利用状況の分析に、あなたが書いた内容やパートナーの名前は含まれません。"
+   ],
+   [
+    "Premium は必要ですか？",
+    "いいえ。Premium は任意です。購入すると、最初につながった相手も Premium を使えます。"
+   ],
+   [
+    "どの iPhone で使えますか？",
+    "LOVOW は iPhone 用のアプリで、iOS 16.4 以降が必要です。"
+   ]
+  ],
+  "last": {
+   "title": "小さな約束を、ひとつから",
+   "lead": "今日、相手のためにできることを1つ選んでください。そして、やってみてください。",
+   "fine": "iOS 16.4 以降の iPhone に対応。Premium は任意です。"
+  },
+  "links": {
+   "support": "https://tetra2585.github.io/lovow-legal/",
+   "privacy": "https://tetra2585.github.io/lovow-legal/privacy/",
+   "terms": "https://tetra2585.github.io/lovow-legal/terms/"
+  },
+  "footNote": "LOVOW は KEISUKE TOMONAGA（tetra2585）が個人で開発しています。"
+ }
+}

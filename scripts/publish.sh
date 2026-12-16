@@ -19,6 +19,9 @@ if [ ! -d "$site/.git" ]; then
   echo "$site がありません。git clone https://github.com/tetra2585/tetra2585.com.git $site を先に行ってください" >&2
   exit 1
 fi
+# 一覧ページの構造化データ (検索向け) と、アプリごとの紹介ページを作り直す
+python3 scripts/build-ld.py
+python3 scripts/build-pages.py
 git add -A
 if git diff --cached --quiet; then
   echo "元のファイルに変更はありません"
@@ -31,6 +34,11 @@ git -C "$site" pull -q --rebase origin main
 mkdir -p "$site/apps"
 rsync -a --delete --exclude .DS_Store index.html apps.json "$site/apps/"
 rsync -a --delete --exclude .DS_Store assets icons "$site/apps/"
+# アプリごとの紹介ページ (英語は https://tetra2585.com/apps/miveliq/、日本語はその下の ja/。pages/*.json の数だけある)。増やしたら handoff/site/sitemap.xml にも足す
+for f in pages/*.json; do
+  id="$(basename "$f" .json)"
+  rsync -a --delete --exclude .DS_Store "$id" "$site/apps/"
+done
 mkdir -p "$site/niko"
 cp niko.html "$site/niko/index.html"
 git -C "$site" add -A apps niko

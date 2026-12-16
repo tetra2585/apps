@@ -1,0 +1,306 @@
+{
+ "id": "miveliq",
+ "name": "Miveliq",
+ "storeId": "6823613421",
+ "checked": "2026-12-16、バージョン 1.1.2",
+ "color": {
+  "accent": "#B79BFF",
+  "mist": "#EDE5FF",
+  "chip": "#F5C77A"
+ },
+ "title": "Miveliq: lock distracting apps, smile to unlock | iPhone app",
+ "description": "Miveliq is an iPhone app that locks the apps you choose, like TikTok or Instagram, and opens them for a few minutes after a short face workout such as holding a smile. Camera video stays on your device. No account.",
+ "ogTitle": "Miveliq: lock distracting apps, smile to unlock",
+ "ogDescription": "An iPhone app that locks the apps you choose and opens them for a few minutes after a short face workout, such as holding a smile for 8 seconds.",
+ "og": {
+  "lines": [
+   "Lock your apps.",
+   "Smile to unlock."
+  ],
+  "chip": "8-second smile = 3 minutes of the app"
+ },
+ "ldDescription": "Miveliq is an iPhone app that locks the apps you choose and opens them for a few minutes after a short face workout, such as holding a smile for 8 seconds. Camera video is processed on the device and never saved or sent. No account is needed. A Miveliq Plus subscription (monthly or yearly) is required; the yearly plan includes a 7-day free trial for eligible users.",
+ "ld": {
+  "operatingSystem": "iOS 16.4 or later",
+  "category": "HealthApplication",
+  "version": "1.1.2",
+  "contentRating": "9+",
+  "languages": [
+   "en",
+   "ja"
+  ]
+ },
+ "hero": {
+  "h1": "Lock the apps you keep opening. Smile to unlock them.",
+  "lead": "Miveliq is an iPhone app that locks the apps you choose, such as TikTok or Instagram. To open one, you do a short face workout in front of the camera, like holding a smile for 8 seconds, and the app opens for a few minutes.",
+  "fine": "Requires a Miveliq Plus subscription. 7-day free trial (yearly plan) for eligible users. For iPhone with iOS 16.4 or later.",
+  "shot": "assets/miveliq-lp/smile.jpg",
+  "shotAlt": "Miveliq face workout screen: hold a smile for 8 seconds while the camera counts",
+  "mascot": "assets/fogule.png",
+  "mascotAlt": "Fogule, the Miveliq character",
+  "deal": [
+   [
+    "8 sec",
+    "smile"
+   ],
+   [
+    "3 min",
+    "of the app"
+   ]
+  ]
+ },
+ "howLead": "Three steps, every time you reach for a locked app.",
+ "steps": [
+  {
+   "img": "assets/miveliq-lp/lock.jpg",
+   "alt": "Lock screen shown when you open a locked app, with the button Unlock with a face workout",
+   "title": "Lock",
+   "text": "Choose the apps you open most and lock them on a schedule. When you open a locked app, Miveliq steps in. There is no button to skip the lock."
+  },
+  {
+   "img": "assets/miveliq-lp/smile.jpg",
+   "alt": "Smile hold workout with a counter at 5 of 8 seconds",
+   "title": "Smile",
+   "text": "Do a quick face workout: hold a smile, open and close your mouth, or blink firmly. The camera counts your face moves on your iPhone."
+  },
+  {
+   "img": "assets/miveliq-lp/unlock.jpg",
+   "alt": "Unlock screen with available time and a choice of minutes to use",
+   "title": "Unlock",
+   "text": "You earn a few minutes. Holding a smile for 8 seconds earns 3 minutes. Use the time right away, or save it and use it within 3 days. When the time is up, the app locks again."
+  }
+ ],
+ "features": [
+  [
+   "17 face workouts",
+   "Smile hold, pucker, winks, tongue out, vowel shapes, expression combos and more."
+  ],
+  [
+   "Locks on a schedule",
+   "Limit apps, app categories and websites, with more than one schedule if you need it."
+  ],
+  [
+   "Discreet mode",
+   "Subtle face moves you can do on the train or at work."
+  ],
+  [
+   "Morning smile bonus",
+   "Your first smile of the morning earns double time."
+  ],
+  [
+   "Journey",
+   "Daily missions, starting with a 7-day course, and longer courses from 14 to 90 days."
+  ],
+  [
+   "Stats and weekly recap",
+   "See your streak, the time you have earned, and how often you held back on the lock screen."
+  ],
+  [
+   "Emergency unlock",
+   "Need an app urgently? Pause all limits for a while, at any time."
+  ],
+  [
+   "Fogule and widgets",
+   "A friendly character who cheers you on, plus Home Screen widgets."
+  ]
+ ],
+ "privacy": [
+  "Camera video is processed on your iPhone. It is never saved and never sent.",
+  "No account. There is no sign-up and no login.",
+  "Your workouts and stats stay on your iPhone.",
+  "To measure its ads, the app shares install and trial events with a measurement partner (AppsFlyer). Tracking happens only if you allow it."
+ ],
+ "pricing": [
+  "Miveliq requires a Miveliq Plus subscription. There is a monthly plan and a yearly plan.",
+  "7-day free trial (yearly plan) for eligible users. Cancel during the trial and you are not charged.",
+  "Prices are shown on the App Store and in the app before you subscribe.",
+  "Without a subscription, you can always remove every restriction the app has set."
+ ],
+ "pricingNote": "Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. Manage or cancel in iPhone Settings → Apple ID → Subscriptions.",
+ "faq": [
+  [
+   "How is Miveliq different from Screen Time?",
+   "Miveliq uses iOS Screen Time to lock the apps you choose. The difference is how a locked app opens: there is no button to skip the lock. You do a short face workout, such as holding a smile for 8 seconds, and earn a few minutes. When the time is up, the app locks again."
+  ],
+  [
+   "Is my face data stored?",
+   "No. Camera video is processed on your iPhone and is never saved or sent. Your workouts and stats also stay on your iPhone."
+  ],
+  [
+   "Do I need an account?",
+   "No. Miveliq has no sign-up and no login."
+  ],
+  [
+   "Which iPhones are supported?",
+   "Miveliq is made for iPhone and requires iOS 16.4 or later. The app is available in English and Japanese."
+  ],
+  [
+   "How much does Miveliq cost?",
+   "Miveliq requires a Miveliq Plus subscription, with a monthly plan and a yearly plan. The yearly plan includes a 7-day free trial for eligible users. Prices are shown on the App Store and in the app before you subscribe. Without a subscription, you can always remove every restriction the app has set."
+  ],
+  [
+   "How do I cancel?",
+   "Open iPhone Settings, tap your Apple ID, then Subscriptions. If you cancel during the 7-day trial of the yearly plan, you are not charged. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period."
+  ],
+  [
+   "What if I need a locked app right away?",
+   "Use Emergency unlock. It pauses all limits for a while, and you can use it at any time."
+  ],
+  [
+   "Can I do the face workouts in public?",
+   "Yes. Discreet mode offers subtle face moves, such as firm blinks, that you can do on the train or at work."
+  ]
+ ],
+ "last": {
+  "title": "Try the smile unlock",
+  "lead": "Pick one app you open too often, lock it, and see how a smile changes the moment you reach for it.",
+  "fine": "Requires a Miveliq Plus subscription. 7-day free trial (yearly plan) for eligible users."
+ },
+ "links": {
+  "support": "https://tetra2585.github.io/miveliq/",
+  "privacy": "https://tetra2585.github.io/miveliq/privacy/",
+  "terms": "https://tetra2585.github.io/miveliq/terms/"
+ },
+ "footNote": "Face workouts are for building a habit of moving your face. They are not medical treatment, and no specific cosmetic result is guaranteed. App limits use iOS Screen Time. Miveliq is made by KEISUKE TOMONAGA (tetra2585), an indie developer.",
+ "ja": {
+  "title": "Miveliq（ミベリック）: つい開くアプリをロックして、笑顔で解除 | iPhone アプリ",
+  "description": "Miveliq は、TikTok や Instagram など自分で選んだアプリをロックし、笑顔キープなどの短い顔トレをすると数分だけ開ける iPhone アプリです。カメラの映像は iPhone の中だけで処理します。アカウントは不要です。",
+  "ogTitle": "Miveliq: つい開くアプリをロックして、笑顔で解除",
+  "ogDescription": "選んだアプリをロックし、8秒の笑顔キープなどの短い顔トレをすると数分だけ開ける iPhone アプリ。",
+  "og": {
+   "lines": [
+    "アプリをロック。",
+    "笑顔で解除。"
+   ],
+   "chip": "8秒の笑顔キープ ＝ アプリ 3分"
+  },
+  "ldDescription": "Miveliq は、選んだアプリをロックし、8秒の笑顔キープなどの短い顔トレをすると数分だけ開ける iPhone アプリです。カメラの映像は端末の中だけで処理し、保存も送信もしません。アカウントは不要です。利用には Miveliq Plus のサブスクリプション（月額または年額）が必要で、年額プランには対象の方向けの7日間の無料トライアルがあります。",
+  "hero": {
+   "h1": "つい開くアプリをロック。笑顔で解除。",
+   "lead": "Miveliq は、TikTok や Instagram など、自分で選んだアプリをロックする iPhone アプリです。開きたいときは、カメラの前で「8秒の笑顔キープ」のような短い顔トレをします。すると、数分だけ使えるようになります。",
+   "fine": "利用には Miveliq Plus のサブスクリプションが必要です。7日間の無料トライアル（年額プラン・対象の方のみ）があります。iOS 16.4 以降の iPhone に対応。",
+   "shot": "assets/miveliq-lp/smile-ja.jpg",
+   "shotAlt": "Miveliq の顔トレの画面。カメラが数えるあいだ、笑顔を8秒キープする",
+   "mascot": "assets/fogule.png",
+   "mascotAlt": "Miveliq のキャラクター、フォーグル",
+   "deal": [
+    [
+     "8秒",
+     "笑顔キープ"
+    ],
+    [
+     "3分",
+     "アプリが使える"
+    ]
+   ]
+  },
+  "howLead": "ロックしたアプリを開くたびに、この3ステップです。",
+  "steps": [
+   {
+    "img": "assets/miveliq-lp/lock-ja.jpg",
+    "alt": "ロックしたアプリを開くと出る画面。「顔トレで解除」のボタンがある",
+    "title": "ロックする",
+    "text": "よく開くアプリを選び、時間帯を決めてロックします。ロックしたアプリを開くと、Miveliq の画面に切り替わります。ロックを飛ばすボタンはありません。"
+   },
+   {
+    "img": "assets/miveliq-lp/smile-ja.jpg",
+    "alt": "笑顔キープの画面。8秒のうち5秒まで進んでいる",
+    "title": "笑顔になる",
+    "text": "短い顔トレをします。笑顔キープ、口の開け閉め、しっかりまばたきなど。カメラが iPhone の中で顔の動きを数えます。"
+   },
+   {
+    "img": "assets/miveliq-lp/unlock-ja.jpg",
+    "alt": "解除の画面。使える時間と、使う分数の選択肢がある",
+    "title": "解除する",
+    "text": "数分の「使える時間」がたまります。8秒の笑顔キープで3分です。すぐ使うことも、ためておいて3日以内に使うこともできます。時間が終わると、アプリはまたロックされます。"
+   }
+  ],
+  "features": [
+   [
+    "17種目の顔トレ",
+    "笑顔キープ、口すぼめ、ウインク、舌出し、母音の口の形、表情の組み合わせなど。"
+   ],
+   [
+    "時間帯ごとにロック",
+    "アプリ、アプリのカテゴリ、Web サイトを制限できます。スケジュールは複数作れます。"
+   ],
+   [
+    "人前でもできる顔トレ",
+    "電車や職場でも目立ちにくい、小さな動きの種目があります。"
+   ],
+   [
+    "朝の笑顔ボーナス",
+    "その日の朝の最初の笑顔は、たまる時間が2倍になります。"
+   ],
+   [
+    "Journey",
+    "7日間のコースから始まる毎日のミッション。14日から90日の長いコースもあります。"
+   ],
+   [
+    "統計と週のふりかえり",
+    "続いた日数、ためた時間、ロック画面で開くのをやめた回数が見られます。"
+   ],
+   [
+    "緊急時の解除",
+    "急ぎでアプリが必要なときは、いつでも、すべての制限をしばらく止められます。"
+   ],
+   [
+    "フォーグルとウィジェット",
+    "応援してくれるキャラクターと、ホーム画面のウィジェット。"
+   ]
+  ],
+  "privacy": [
+   "カメラの映像は iPhone の中で処理します。保存も送信もしません。",
+   "アカウントは不要です。登録もログインもありません。",
+   "顔トレの記録と統計は、iPhone の中に残ります。",
+   "広告の効果を測るため、インストールとトライアル開始の情報を計測パートナー（AppsFlyer）と共有します。トラッキングは、あなたが許可した場合だけ行います。"
+  ],
+  "pricing": [
+   "Miveliq の利用には、Miveliq Plus のサブスクリプションが必要です。月額プランと年額プランがあります。",
+   "7日間の無料トライアル（年額プラン・対象の方のみ）があります。トライアル中に解約すれば、料金はかかりません。",
+   "金額は、登録の前に App Store とアプリの中で確認できます。",
+   "サブスクリプションがなくても、アプリが設定した制限は、いつでもすべて外せます。"
+  ],
+  "pricingNote": "サブスクリプションは、いまの期間が終わる24時間前までに解約しないかぎり、自動で更新されます。管理や解約は、iPhone の「設定」→ Apple ID →「サブスクリプション」から行えます。",
+  "faq": [
+   [
+    "Miveliq は、iPhone のスクリーンタイムと何が違いますか？",
+    "Miveliq は、iOS のスクリーンタイムの仕組みを使って、選んだアプリをロックします。違うのは開き方です。ロックを飛ばすボタンはありません。8秒の笑顔キープのような短い顔トレをすると、数分の時間がたまります。時間が終わると、アプリはまたロックされます。"
+   ],
+   [
+    "顔のデータは保存されますか？",
+    "いいえ。カメラの映像は iPhone の中で処理し、保存も送信もしません。顔トレの記録と統計も iPhone の中に残ります。"
+   ],
+   [
+    "アカウントは必要ですか？",
+    "いいえ。Miveliq には登録もログインもありません。"
+   ],
+   [
+    "どの iPhone で使えますか？",
+    "Miveliq は iPhone 用のアプリで、iOS 16.4 以降が必要です。日本語と英語に対応しています。"
+   ],
+   [
+    "料金はいくらですか？",
+    "Miveliq の利用には Miveliq Plus のサブスクリプションが必要で、月額プランと年額プランがあります。年額プランには、対象の方向けの7日間の無料トライアルがあります。金額は、登録の前に App Store とアプリの中で確認できます。サブスクリプションがなくても、アプリが設定した制限はいつでもすべて外せます。"
+   ],
+   [
+    "解約するには？",
+    "iPhone の「設定」を開き、Apple ID をタップして「サブスクリプション」を選びます。年額プランの7日間のトライアル中に解約すれば、料金はかかりません。サブスクリプションは、いまの期間が終わる24時間前までに解約しないかぎり、自動で更新されます。"
+   ],
+   [
+    "ロックしたアプリが、いますぐ必要になったら？",
+    "緊急時の解除を使ってください。すべての制限をしばらく止められます。いつでも使えます。"
+   ],
+   [
+    "人前でも顔トレはできますか？",
+    "はい。しっかりまばたきのように、電車や職場でも目立ちにくい小さな動きの種目があります。"
+   ]
+  ],
+  "last": {
+   "title": "笑顔で解除を、ためしてみる",
+   "lead": "つい開いてしまうアプリを1つ選んで、ロックしてみてください。手が伸びた瞬間が、笑顔でどう変わるかがわかります。",
+   "fine": "利用には Miveliq Plus のサブスクリプションが必要です。7日間の無料トライアル（年額プラン・対象の方のみ）があります。"
+  },
+  "footNote": "顔トレは、顔を動かす習慣づくりのためのものです。医療行為ではなく、特定の美容上の結果を保証するものでもありません。アプリの制限には iOS のスクリーンタイムを使っています。Miveliq は KEISUKE TOMONAGA（tetra2585）が個人で開発しています。"
+ }
+}

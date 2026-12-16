@@ -1,0 +1,290 @@
+{
+ "id": "toviqu",
+ "name": "TOVIQU",
+ "storeId": "6826421277",
+ "checked": "2026-12-16、バージョン 1.1.0",
+ "color": {
+  "accent": "#FF9A4D",
+  "mist": "#FFE8D4",
+  "chip": "#F5C77A"
+ },
+ "title": "TOVIQU: block distracting apps during your work hours | iPhone app",
+ "description": "TOVIQU is an iPhone app that automatically restricts distracting apps during the work hours you set. Emergency unlock is always instant, phone calls are never restricted, and a Fox Guardian turns focus time into an adventure.",
+ "ogTitle": "TOVIQU: block distracting apps during your work hours",
+ "ogDescription": "An iPhone app that seals distracting apps automatically during the work hours you set. Emergency unlock is always instant.",
+ "og": {
+  "lines": [
+   "A fox guards your",
+   "phone at work."
+  ],
+  "chip": "Emergency unlock is always instant"
+ },
+ "ldDescription": "TOVIQU is an iPhone app that automatically restricts distracting apps during the work hours you set, including night shifts across midnight. Emergency unlock is always instant, and phone and emergency calls are never restricted. Focus time powers an adventure with the Fox Guardian. Sealing apps during work hours requires TOVIQU PRO: an annual or monthly subscription, each with a 1-week free trial for eligible users, or a lifetime purchase.",
+ "ld": {
+  "operatingSystem": "iOS 16.4 or later",
+  "category": "ProductivityApplication",
+  "version": "1.1.0",
+  "contentRating": "4+",
+  "languages": [
+   "en",
+   "ja"
+  ]
+ },
+ "hero": {
+  "h1": "Your phone stays quiet while you work.",
+  "lead": "TOVIQU is an iPhone app that automatically restricts distracting apps during the work hours you set. When your shift starts, your chosen apps are sealed. When it ends, they open again.",
+  "fine": "Sealing apps requires TOVIQU PRO. 1-week free trial (annual or monthly plan) for eligible users. For iPhone with iOS 16.4 or later.",
+  "shot": "assets/toviqu-home-en.jpg",
+  "shotAlt": "TOVIQU home screen during a shift: apps locked, focus time 5 hours 42 minutes, with the Fox Guardian",
+  "mascot": "assets/toviqu-mascot.png",
+  "mascotAlt": "The Fox Guardian, the TOVIQU character",
+  "chip": "Emergency unlock: always instant"
+ },
+ "howLead": "Set it once. TOVIQU follows your schedule from then on.",
+ "steps": [
+  {
+   "img": "assets/toviqu-home-en.jpg",
+   "alt": "On shift screen showing locked status, focus time and shift progress",
+   "title": "Set your work hours",
+   "text": "Choose your days and hours. When your shift starts, your chosen apps are restricted automatically. Night shifts across midnight are supported."
+  },
+  {
+   "img": "assets/toviqu-emergency-en.jpg",
+   "alt": "Emergency unlock screen with the buttons Unlock for 30 minutes and Unlock for the rest of today",
+   "title": "Stay safe while you focus",
+   "text": "Emergency unlock works instantly, with no waiting and no limits. Phone and emergency calls are never restricted. For other moments, a temporary unlock asks you to wait a few seconds first."
+  },
+  {
+   "img": "assets/toviqu-adventure-en.jpg",
+   "alt": "Adventure screen: the fox on floor 7 of the Focus Dungeon, with work quests",
+   "title": "See what your focus built",
+   "text": "Focus time becomes energy that moves the Fox Guardian through the dungeon. Quests, city building and outfits are waiting after your shift."
+  }
+ ],
+ "features": [
+  [
+   "Automatic restrictions",
+   "Set your days and hours once. Restrictions start and end with your shift."
+  ],
+  [
+   "Seal everything except allowed apps",
+   "Keep only your work apps open, including apps you install later."
+  ],
+  [
+   "Breaks and schedule changes",
+   "Breaks from 5 minutes to 3 hours, time off mid-shift, and one-day schedule changes."
+  ],
+  [
+   "Emergency unlock",
+   "Always instant. No waiting, no limits."
+  ],
+  [
+   "A moment to think",
+   "A temporary unlock asks you to wait a few seconds first. Choosing \"Never mind\" counts as a win."
+  ],
+  [
+   "Adventure with the Fox Guardian",
+   "Quests, city building and outfits. No paid gacha."
+  ],
+  [
+   "Reports",
+   "Today's focus time, detours and focus score. Estimates and measured values are always shown separately."
+  ],
+  [
+   "Night shifts",
+   "Schedules that cross midnight are supported."
+  ]
+ ],
+ "privacy": [
+  "App names, unlock reasons and location never leave your device.",
+  "No account is needed for personal use.",
+  "Restricting apps requires permission for iPhone Screen Time (Family Controls).",
+  "You can turn restrictions off at any time in iPhone Settings (Screen Time)."
+ ],
+ "pricing": [
+  "From version 1.1, sealing apps during your work hours requires TOVIQU PRO. People who started on version 1.0 keep their existing access.",
+  "TOVIQU PRO is an annual or a monthly subscription. 1-week free trial (annual or monthly plan) for eligible users.",
+  "A lifetime option is also available: pay once, with no renewals.",
+  "Emergency unlock always works instantly, with or without PRO. When a subscription ends, the app stops sealing apps.",
+  "Prices are shown on the App Store and in the app before you subscribe."
+ ],
+ "pricingNote": "Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. Manage or cancel in iPhone Settings → Apple ID → Subscriptions.",
+ "faq": [
+  [
+   "What does TOVIQU do?",
+   "TOVIQU automatically restricts distracting apps on your iPhone during the work hours you set. When your shift starts, your chosen apps are sealed."
+  ],
+  [
+   "What happens in an emergency?",
+   "Emergency unlock is always instant, with no waiting and no limits. Phone and emergency calls are never restricted. You can also turn restrictions off at any time in iPhone Settings (Screen Time)."
+  ],
+  [
+   "Does TOVIQU work for night shifts?",
+   "Yes. Night shifts across midnight are supported."
+  ],
+  [
+   "Can I keep my work apps open?",
+   "Yes. The recommended mode, \"Seal everything except allowed apps\", keeps only your work apps open, including apps you install later."
+  ],
+  [
+   "Does my employer see my data?",
+   "App names, unlock reasons and location never leave your device. No account is needed for personal use."
+  ],
+  [
+   "How much does TOVIQU cost?",
+   "Sealing apps during your work hours requires TOVIQU PRO. PRO is an annual or monthly subscription, each with a 1-week free trial for eligible users, or a lifetime purchase. Prices are shown on the App Store and in the app before you subscribe."
+  ],
+  [
+   "How do I cancel?",
+   "Open iPhone Settings, tap your Apple ID, then Subscriptions. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the period."
+  ],
+  [
+   "Which iPhones are supported?",
+   "TOVIQU is made for iPhone and requires iOS 16.4 or later. The app is available in English and Japanese."
+  ]
+ ],
+ "last": {
+  "title": "Let the fox guard your phone",
+  "lead": "Set your work hours once, and let your shift start without the pull of your phone.",
+  "fine": "Sealing apps requires TOVIQU PRO. 1-week free trial (annual or monthly plan) for eligible users."
+ },
+ "links": {
+  "support": "https://tetra2585.github.io/toviqu/support.html",
+  "privacy": "https://tetra2585.github.io/toviqu/privacy.html",
+  "terms": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+ },
+ "footNote": "App restrictions use iPhone Screen Time (Family Controls). TOVIQU is made by KEISUKE TOMONAGA (tetra2585), an indie developer.",
+ "ja": {
+  "title": "TOVIQU（トビク）: 勤務時間のあいだ、気が散るアプリを自動で封印 | iPhone アプリ",
+  "description": "TOVIQU は、決めた勤務時間のあいだ、気が散るアプリを自動で制限する iPhone アプリです。緊急解除はいつでもすぐ使え、電話は制限されません。集中した時間は、キツネの番人の冒険になります。",
+  "ogTitle": "TOVIQU: 勤務時間のあいだ、気が散るアプリを自動で封印",
+  "ogDescription": "決めた勤務時間のあいだ、気が散るアプリを自動で封印する iPhone アプリ。緊急解除はいつでもすぐ使えます。",
+  "og": {
+   "lines": [
+    "勤務中のスマホは、",
+    "キツネが見張る。"
+   ],
+   "chip": "緊急解除は、いつでもすぐ"
+  },
+  "ldDescription": "TOVIQU は、決めた勤務時間のあいだ、気が散るアプリを自動で制限する iPhone アプリです。日付をまたぐ夜勤にも対応しています。緊急解除はいつでもすぐ使え、電話と緊急通報は制限されません。集中した時間は、キツネの番人の冒険のエネルギーになります。勤務時間中のアプリの封印には TOVIQU PRO が必要です。PRO は年額または月額のサブスクリプション（どちらも対象の方向けの1週間の無料トライアル付き）か、買い切りで購入できます。",
+  "hero": {
+   "h1": "仕事のあいだ、スマホは静かに。",
+   "lead": "TOVIQU は、決めた勤務時間のあいだ、気が散るアプリを自動で制限する iPhone アプリです。勤務が始まると、選んだアプリが封印されます。終わると、また開けるようになります。",
+   "fine": "アプリの封印には TOVIQU PRO が必要です。1週間の無料トライアル（年額・月額プラン、対象の方のみ）があります。iOS 16.4 以降の iPhone に対応。",
+   "shot": "assets/toviqu-home-ja.jpg",
+   "shotAlt": "勤務中の TOVIQU のホーム画面。ロック中、集中の時間は5時間41分。キツネの番人がいる",
+   "mascot": "assets/toviqu-mascot.png",
+   "mascotAlt": "TOVIQU のキャラクター、キツネの番人",
+   "chip": "緊急解除は、いつでもすぐ"
+  },
+  "howLead": "設定は最初の1回だけ。あとは TOVIQU が予定どおりに動きます。",
+  "steps": [
+   {
+    "img": "assets/toviqu-home-ja.jpg",
+    "alt": "勤務中の画面。ロック中の表示、集中の時間、勤務の進み具合が出ている",
+    "title": "勤務時間を決める",
+    "text": "曜日と時間を選びます。勤務が始まると、選んだアプリが自動で制限されます。日付をまたぐ夜勤にも対応しています。"
+   },
+   {
+    "img": "assets/toviqu-emergency-ja.jpg",
+    "alt": "緊急解除の画面。「30分解除する」「今日はすべて解除する」のボタンがある",
+    "title": "集中していても、安全に",
+    "text": "緊急解除は、待ち時間も回数制限もなく、すぐに使えます。電話と緊急通報は制限されません。それ以外のときの一時解除は、数秒待ってから開く仕組みです。"
+   },
+   {
+    "img": "assets/toviqu-adventure-ja.jpg",
+    "alt": "冒険の画面。キツネが集中ダンジョンの第7層にいて、勤務クエストが並んでいる",
+    "title": "集中の成果を見る",
+    "text": "集中した時間はエネルギーになり、キツネの番人がダンジョンを進みます。クエスト、街づくり、着せ替えは、退勤後にどうぞ。"
+   }
+  ],
+  "features": [
+   [
+    "自動で制限",
+    "曜日と時間を一度決めるだけ。勤務の開始と終了に合わせて、制限が始まり、終わります。"
+   ],
+   [
+    "許可したアプリ以外を、すべて封印",
+    "仕事で使うアプリだけを開けておけます。あとから入れたアプリも封印の対象です。"
+   ],
+   [
+    "休憩と予定の変更",
+    "5分から3時間の休憩、勤務の途中での早退、その日だけの予定変更ができます。"
+   ],
+   [
+    "緊急解除",
+    "いつでもすぐ。待ち時間も回数制限もありません。"
+   ],
+   [
+    "ひと呼吸おく",
+    "一時解除は、数秒待ってから開きます。そこで開くのをやめると、「勝ち」として数えます。"
+   ],
+   [
+    "キツネの番人と冒険",
+    "クエスト、街づくり、着せ替え。有料のガチャはありません。"
+   ],
+   [
+    "記録",
+    "今日の集中時間、寄り道の回数、集中スコア。推定の値と実際に測った値は、いつも分けて表示します。"
+   ],
+   [
+    "夜勤にも対応",
+    "日付をまたぐスケジュールを組めます。"
+   ]
+  ],
+  "privacy": [
+   "アプリの名前、解除の理由、位置情報が、端末の外に出ることはありません。",
+   "個人で使う場合、アカウントは不要です。",
+   "アプリの制限には、iPhone のスクリーンタイム（Family Controls）の許可が必要です。",
+   "制限は、iPhone の「設定」（スクリーンタイム）からいつでも止められます。"
+  ],
+  "pricing": [
+   "バージョン 1.1 から、勤務時間中のアプリの封印には TOVIQU PRO が必要です。バージョン 1.0 から使っている方は、これまでどおり使えます。",
+   "TOVIQU PRO は、年額または月額のサブスクリプションです。1週間の無料トライアル（年額・月額プラン、対象の方のみ）があります。",
+   "買い切りも選べます。支払いは1回だけで、更新はありません。",
+   "緊急解除は、PRO の有無にかかわらず、いつでもすぐ使えます。サブスクリプションが終わると、アプリは封印をやめます。",
+   "金額は、登録の前に App Store とアプリの中で確認できます。"
+  ],
+  "pricingNote": "サブスクリプションは、いまの期間が終わる24時間前までに解約しないかぎり、自動で更新されます。管理や解約は、iPhone の「設定」→ Apple ID →「サブスクリプション」から行えます。",
+  "faq": [
+   [
+    "TOVIQU は何をするアプリですか？",
+    "TOVIQU は、決めた勤務時間のあいだ、iPhone の気が散るアプリを自動で制限します。勤務が始まると、選んだアプリが封印されます。"
+   ],
+   [
+    "緊急のときはどうなりますか？",
+    "緊急解除は、待ち時間も回数制限もなく、いつでもすぐ使えます。電話と緊急通報は制限されません。iPhone の「設定」（スクリーンタイム）から、いつでも制限を止めることもできます。"
+   ],
+   [
+    "夜勤でも使えますか？",
+    "はい。日付をまたぐ夜勤に対応しています。"
+   ],
+   [
+    "仕事で使うアプリは開けておけますか？",
+    "はい。おすすめの「許可したアプリ以外を、すべて封印」なら、仕事で使うアプリだけを開けておけます。あとから入れたアプリも封印の対象になります。"
+   ],
+   [
+    "勤務先にデータは見られますか？",
+    "アプリの名前、解除の理由、位置情報が、端末の外に出ることはありません。個人で使う場合、アカウントは不要です。"
+   ],
+   [
+    "料金はいくらですか？",
+    "勤務時間中のアプリの封印には TOVIQU PRO が必要です。PRO は年額または月額のサブスクリプション（どちらも対象の方向けの1週間の無料トライアル付き）か、買い切りで購入できます。金額は、登録の前に App Store とアプリの中で確認できます。"
+   ],
+   [
+    "解約するには？",
+    "iPhone の「設定」を開き、Apple ID をタップして「サブスクリプション」を選びます。サブスクリプションは、期間が終わる24時間前までに解約しないかぎり、自動で更新されます。"
+   ],
+   [
+    "どの iPhone で使えますか？",
+    "TOVIQU は iPhone 用のアプリで、iOS 16.4 以降が必要です。日本語と英語に対応しています。"
+   ]
+  ],
+  "last": {
+   "title": "スマホの見張りは、キツネにまかせる",
+   "lead": "勤務時間を一度決めるだけ。スマホに引っぱられずに、仕事を始められます。",
+   "fine": "アプリの封印には TOVIQU PRO が必要です。1週間の無料トライアル（年額・月額プラン、対象の方のみ）があります。"
+  },
+  "footNote": "アプリの制限には、iPhone のスクリーンタイム（Family Controls）を使っています。TOVIQU は KEISUKE TOMONAGA（tetra2585）が個人で開発しています。"
+ }
+}
