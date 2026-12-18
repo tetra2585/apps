@@ -23,7 +23,6 @@
  "ld": {
   "operatingSystem": "iOS 16.4 or later",
   "category": "HealthApplication",
-  "version": "1.1.2",
   "contentRating": "9+",
   "languages": [
    "en",
@@ -108,7 +107,9 @@
   "Camera video is processed on your iPhone. It is never saved and never sent.",
   "No account. There is no sign-up and no login.",
   "Your workouts and stats stay on your iPhone.",
-  "To measure its ads, the app shares install and trial events with a measurement partner (AppsFlyer). Tracking happens only if you allow it."
+  "To measure its ads, the app shares install and trial events with a measurement partner (AppsFlyer). Tracking happens only if you allow it.",
+  "Miveliq uses RevenueCat to check and manage your subscription purchases.",
+  "Miveliq uses InfluTo to credit creators who recommend the app, including any creator code you enter."
  ],
  "pricing": [
   "Miveliq requires a Miveliq Plus subscription. There is a monthly plan and a yearly plan.",
@@ -253,7 +254,9 @@
    "カメラの映像は iPhone の中で処理します。保存も送信もしません。",
    "アカウントは不要です。登録もログインもありません。",
    "顔トレの記録と統計は、iPhone の中に残ります。",
-   "広告の効果を測るため、インストールとトライアル開始の情報を計測パートナー（AppsFlyer）と共有します。トラッキングは、あなたが許可した場合だけ行います。"
+   "広告の効果を測るため、インストールとトライアル開始の情報を計測パートナー（AppsFlyer）と共有します。トラッキングは、あなたが許可した場合だけ行います。",
+   "サブスクリプションの購入状態の確認と管理に、RevenueCat を使います。",
+   "アプリを紹介したクリエイターに成果を記録するために、InfluTo を使います。入力したクリエイターコードも送られます。"
   ],
   "pricing": [
    "Miveliq の利用には、Miveliq Plus のサブスクリプションが必要です。月額プランと年額プランがあります。",

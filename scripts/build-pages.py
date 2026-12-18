@@ -191,11 +191,13 @@ def build(p, lang='en'):
         'image': SITE + 'icons/%s.jpg' % i,
         'screenshot': [SITE + s['img'] for s in p['steps']],
         'operatingSystem': L['operatingSystem'], 'availableOnDevice': 'iPhone',
-        'applicationCategory': L['category'], 'softwareVersion': L['version'], 'contentRating': L['contentRating'],
+        'applicationCategory': L['category'], 'softwareVersion': L.get('version'), 'contentRating': L['contentRating'],
         'author': {'@type': 'Person', 'name': 'KEISUKE TOMONAGA', 'url': 'https://tetra2585.com/'},
         'featureList': [f[0] + (' — ' if ja else ': ') + f[1] for f in p['features']],
     }
     if L.get('languages'): app_ld['inLanguage'] = L['languages']
+    # バージョンは更新のたびに古くなるので、json に "version" を書いたアプリだけ出す
+    if not L.get('version'): del app_ld['softwareVersion']
     faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
         {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in p['faq']]}
     crumbs = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
