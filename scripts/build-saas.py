@@ -58,6 +58,10 @@ CSS = r'''
   dd p + p { margin-top: 6px; }
   dd a, .sheet .more a { text-decoration: underline; text-decoration-color: var(--blue); }
   mark { background: var(--brass); color: var(--ink); padding: 1px 6px; font-weight: 700; }
+  .sheet .more a.buy { flex: 0 0 100%; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 14px 20px; margin-bottom: 8px; background: var(--blue); color: #fff; text-decoration: none; border-radius: 4px; font-size: 17px; }
+  .sheet .more a.buy small { font-size: 12px; font-weight: 500; opacity: .85; }
+  .sheet .more a.buy:hover { filter: brightness(1.15); }
+  @media (min-width: 640px) { .sheet .more a.buy { flex: 0 0 auto; min-width: 280px; margin-right: 100%; } }
   .more { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px 24px; font-weight: 700; font-size: 15px; }
   .note { margin-top: 18px; font-size: 14px; color: var(--mut); }
   @media (max-width: 519px) { dl { grid-template-columns: 1fr; } dt { max-width: none; padding-bottom: 2px; background: none; font-size: 13.5px; } dd { border-top: 0; padding-top: 0; } }
@@ -106,7 +110,7 @@ for p in data['products']:
     cards += ['<section class="sheet" id="%s">' % e(p['id']), '  <h2>%s</h2>' % e(p['name']), '  <p class="sum">%s</p>' % rich(p['summary']), '  <dl>']
     cards += ['    <dt>%s</dt><dd>%s</dd>' % (e(k), cell(v)) for k, v in p['card']]
     cards += ['  </dl>', '  <p class="more">',
-        ('    <a href="%s" rel="noopener">購入する</a>' % e(p['buy'])) if p.get('buy') else '',
+        ('    <a class="buy" href="%s" rel="noopener">購入する<small>Stripe の支払いページへ</small></a>' % e(p['buy'])) if p.get('buy') else '',
         '    <a href="%s/tokushoho/">特定商取引法に基づく表記</a>' % e(p['id']),
         '    <a href="mailto:%s">お問い合わせ</a>' % e(data['seller']['メールアドレス']), '  </p>', '</section>']
 any_draft = bool(drafts)

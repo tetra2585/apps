@@ -11,6 +11,7 @@
   {
    "id": "haken-nenpo-note",
    "name": "派遣年報ノート",
+   "buy": "https://buy.stripe.com/7sY28t9V63QRaKc99i6Ri00",
    "summary": "労働者派遣事業報告書（様式第11号）に書く数字を、名簿・派遣契約・月ごとの実績から集計するソフトです。",
    "card": [
     ["対象", "労働者派遣事業を行う事業者"],
