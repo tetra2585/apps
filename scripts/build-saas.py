@@ -4,6 +4,7 @@
 saas.json から、公開用のリポジトリ handoff/site/ の中に次の 2 種類を作り直す。
   saas/index.html                    商品の一覧                          https://tetra2585.com/saas/
   saas/<id>/tokushoho/index.html     商品ごとの特定商取引法に基づく表記   https://tetra2585.com/saas/<id>/tokushoho/
+  saas/sender/index.html            営業メールの差出人情報 (mail_sender)  https://tetra2585.com/saas/sender/
 商品を足すとき: saas.json の products に 1 つ足す → このスクリプト → handoff/site/sitemap.xml に 2 行。
 事業者の欄 (販売事業者〜メールアドレス) は seller に 1 回だけ書き、全商品で使い回す。商品側の legal に同じ見出しを書けば、その商品だけ入れ替わる。
 値に〔未定〕が残っているページは、下書きの帯が出て、検索に載らない印 (noindex) が付く。
@@ -118,5 +119,14 @@ body = ['<div class="head">', '  <p class="of">tetra2585 のマイクロSaaS</p>
     '  <p class="lead">ひとつの仕事のための、小さなソフトを販売しています。</p>', '</div>',
     DRAFT if any_draft else ''] + cards
 page('index.html', '小さな業務ソフト（マイクロSaaS） | tetra2585', 'tetra2585 が販売している、ひとつの仕事のための小さな業務ソフトの一覧です。', SITE, any_draft, body)
+# 営業メールの署名からリンクする、差出人情報のページ (特定電子メール法の表示)。一覧からはリンクせず、検索にも載せない
+if data.get('mail_sender'):
+    body = ['<div class="head">', '  <p class="of">tetra2585 からのメールについて</p>', '  <h1>差出人情報</h1>',
+        '  <p class="lead">tetra2585 がお送りするご案内メールの、差出人と連絡先です。</p>', '</div>',
+        '<section class="sheet">', '  <dl style="margin-top:0">']
+    body += ['    <dt>%s</dt><dd>%s</dd>' % (e(k), cell(v)) for k, v in data['mail_sender']]
+    body += ['  </dl>', '</section>']
+    page(os.path.join('sender', 'index.html'), '差出人情報 | tetra2585', 'tetra2585 がお送りするメールの差出人、住所、連絡先、配信停止の方法です。', SITE + 'sender/', True, body)
+    print('作りました: saas/sender/index.html (差出人情報)')
 print('作りました: saas/index.html と、表記ページ %d 枚' % len(data['products']))
 if drafts: print('〔未定〕が残っています (下書きの帯が出ます):', ', '.join(drafts))
