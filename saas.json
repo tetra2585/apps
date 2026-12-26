@@ -1,5 +1,5 @@
 {
- "_memo": "マイクロSaaS (小さな業務ソフト) の一覧と、商品ごとの特定商取引法に基づく表記。scripts/build-saas.py がここからページを作る。商品を足すときは products に 1 つ足す。値に〔未定〕が残っているページは、下書きの帯が出て検索にも載らない。",
+ "_memo": "英語の文は en に書く (seller と business は一番下の en、商品は商品ごとの en。見出しの数と順番は日本語と同じにする)。差出人情報 (mail_sender) は日本語だけ。マイクロSaaS (小さな業務ソフト) の一覧と、商品ごとの特定商取引法に基づく表記。scripts/build-saas.py がここからページを作る。商品を足すときは products に 1 つ足す。値に〔未定〕が残っているページは、下書きの帯が出て検索にも載らない。",
  "seller": {
   "販売事業者": "tetra2585",
   "運営統括責任者": "KEISUKE TOMONAGA",
@@ -42,7 +42,45 @@
     ["返品・返金（商品に不備がない場合）", "ソフトという商品の性質上、お届け後の返品・返金はできません。"],
     ["動作環境", "Windows または Mac のパソコンで、Google Chrome または Microsoft Edge"],
     ["販売対象", "労働者派遣事業を行う事業者（事業のためのご購入）"]
-   ]
+   ],
+   "en": {
+    "name": "Haken Nenpo Note (派遣年報ノート)",
+    "summary": "Software that totals the figures for Japan's Worker Dispatching Business Report (Form No. 11) from your worker roster, dispatch contracts, and monthly records.",
+    "card": [
+     ["Who it is for", "Businesses that operate a worker dispatching business"],
+     ["Price", "1 license: 29,800 yen (tax included)"],
+     ["System requirements", "A Windows or Mac computer with Google Chrome or Microsoft Edge"],
+     ["Language", "The software is in Japanese only."]
+    ],
+    "legal": [
+     ["Price", [
+       "Haken Nenpo Note, 1 license: 29,800 yen (tax included)",
+       "One license covers one dispatching business office, on up to 3 computers at that office.",
+       "New versions released more than one year after your purchase date: 9,800 yen (tax included)"
+     ]],
+     ["Fees other than the price", "None. You pay your own internet connection costs."],
+     ["Payment method", "Credit card (Stripe payment page)"],
+     ["Payment timing", "At the time of order"],
+     ["Delivery", "Within 2 business days after we confirm your payment, we email you the software file and your license number."],
+     ["Returns and refunds (if the product is defective)", "If the software cannot be used because of a defect on our side and we cannot fix it, we refund the full amount. Please first email sales@tetra2585.com and describe the problem."],
+     ["Returns and refunds (if the product is not defective)", "Because this product is software, we cannot accept returns or give refunds after delivery."],
+     ["System requirements", "A Windows or Mac computer with Google Chrome or Microsoft Edge"],
+     ["Who can buy", "Businesses that operate a worker dispatching business (purchase for business use)"]
+    ]
+   }
   }
- ]
+ ],
+ "en": {
+  "seller": {
+   "Seller": "tetra2585",
+   "Operations manager": "KEISUKE TOMONAGA",
+   "Address": "Disclosed without delay upon request.",
+   "Phone number": "Disclosed without delay upon request.",
+   "Email": "sales@tetra2585.com"
+  },
+  "business": [
+   {"name": "Recruitment Content", "status": "In development", "summary": "Custom recruiting pages and web content that lets applicants try the job, built for each role."},
+   {"name": "Micro-SaaS", "summary": "We sell small business software, each made for one job.", "href": "/saas/en/", "link": "See all software", "products": true}
+  ]
+ }
 }
