@@ -91,7 +91,7 @@ def page(path, title, desc, url, draft, body):
         '<style>' + CSS + '</style>', '</head>', '<body>',
         '<header class="bar"><a class="brand" href="/"><i class="tri"></i>tetra2585</a><a class="back" href="/saas/">業務ソフトの一覧</a></header>',
         '<main class="wrap">'] + body + ['</main>',
-        '<footer><div class="wrap">', '  <nav><a href="/business/">法人向けサービス</a><a href="/saas/">業務ソフトの一覧</a><a href="/recruitment/">採用コンテンツ制作</a><a href="/">tetra2585.com</a></nav>',
+        '<footer><div class="wrap">', '  <nav><a href="/business/">法人向けサービス</a><a href="/saas/">業務ソフトの一覧</a><a href="/">tetra2585.com</a></nav>',
         '  <div>© 2026 tetra2585</div>', '</div></footer>', '</body>', '</html>', '']
     full = os.path.join(OUT, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
@@ -134,7 +134,8 @@ if data.get('business'):
         body += ['<section class="sheet">', '  <h2>%s%s</h2>' % (e(s['name']), ('<span class="tag">%s</span>' % e(s['status'])) if s.get('status') else ''), '  <p class="sum">%s</p>' % rich(s['summary'])]
         if s.get('products'):
             body += ['  <ul class="kids">'] + ['    <li><a href="/saas/#%s"><b>%s</b><span>%s</span></a></li>' % (e(p['id']), e(p['name']), e(p['summary'])) for p in data['products']] + ['  </ul>']
-        body += ['  <p class="more"><a href="%s">%s</a></p>' % (e(s['href']), e(s['link'])), '</section>']
+        body += ['  <p class="more"><a href="%s">%s</a></p>' % (e(s['href']), e(s['link']))] if s.get('href') else []   # href がないサービス (開発中など) は、リンクを出さない
+        body += ['</section>']
     page(os.path.join('..', 'business', 'index.html'), '法人向けサービス | tetra2585', 'tetra2585 の法人向けサービスの一覧です。採用コンテンツ制作と、小さな業務ソフトの販売をご案内しています。', 'https://tetra2585.com/business/', False, body)
     print('作りました: business/index.html (法人向けサービスの一覧)')
 # 営業メールの署名からリンクする、差出人情報のページ (特定電子メール法の表示)。一覧からはリンクせず、検索にも載せない
