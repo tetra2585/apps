@@ -4,6 +4,7 @@
 saas.json から、公開用のリポジトリ handoff/site/ の中に次の 2 種類を作り直す。
   saas/index.html                    商品の一覧                          https://tetra2585.com/saas/
   saas/<id>/tokushoho/index.html     商品ごとの特定商取引法に基づく表記   https://tetra2585.com/saas/<id>/tokushoho/
+  business/index.html               法人向けサービスの一覧 (business)     https://tetra2585.com/business/
   saas/sender/index.html            営業メールの差出人情報 (mail_sender)  https://tetra2585.com/saas/sender/
 商品を足すとき: saas.json の products に 1 つ足す → このスクリプト → handoff/site/sitemap.xml に 2 行。
 事業者の欄 (販売事業者〜メールアドレス) は seller に 1 回だけ書き、全商品で使い回す。商品側の legal に同じ見出しを書けば、その商品だけ入れ替わる。
@@ -64,6 +65,12 @@ CSS = r'''
   .sheet .more a.buy:hover { filter: brightness(1.15); }
   @media (min-width: 640px) { .sheet .more a.buy { flex: 0 0 auto; min-width: 280px; margin-right: 100%; } }
   .more { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px 24px; font-weight: 700; font-size: 15px; }
+  .tag { display: inline-block; margin-left: 12px; padding: 1px 9px; border: 1.5px solid var(--blue); color: var(--blue); font-family: var(--font); font-size: 12.5px; font-weight: 700; vertical-align: 4px; }
+  .kids { list-style: none; margin: 20px 0 0; padding: 0; border: 1.5px solid var(--rule); }
+  .kids li + li { border-top: 1px solid var(--rule); }
+  .kids a { display: block; padding: 13px 16px; text-decoration: none; background: var(--fill); }
+  .kids b { display: block; font-size: 16.5px; text-decoration: underline; text-decoration-color: var(--blue); text-underline-offset: 4px; }
+  .kids span { display: block; font-size: 14.5px; color: var(--mut); }
   .note { margin-top: 18px; font-size: 14px; color: var(--mut); }
   @media (max-width: 519px) { dl { grid-template-columns: 1fr; } dt { max-width: none; padding-bottom: 2px; background: none; font-size: 13.5px; } dd { border-top: 0; padding-top: 0; } }
   footer { padding: 6px 18px 44px; font-size: 13.5px; color: rgba(255, 255, 255, .85); }
@@ -84,7 +91,7 @@ def page(path, title, desc, url, draft, body):
         '<style>' + CSS + '</style>', '</head>', '<body>',
         '<header class="bar"><a class="brand" href="/"><i class="tri"></i>tetra2585</a><a class="back" href="/saas/">業務ソフトの一覧</a></header>',
         '<main class="wrap">'] + body + ['</main>',
-        '<footer><div class="wrap">', '  <nav><a href="/saas/">業務ソフトの一覧</a><a href="/recruitment/">採用コンテンツ制作</a><a href="/">tetra2585.com</a></nav>',
+        '<footer><div class="wrap">', '  <nav><a href="/business/">法人向けサービス</a><a href="/saas/">業務ソフトの一覧</a><a href="/recruitment/">採用コンテンツ制作</a><a href="/">tetra2585.com</a></nav>',
         '  <div>© 2026 tetra2585</div>', '</div></footer>', '</body>', '</html>', '']
     full = os.path.join(OUT, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
@@ -119,6 +126,17 @@ body = ['<div class="head">', '  <p class="of">tetra2585 のマイクロSaaS</p>
     '  <p class="lead">ひとつの仕事のための、小さなソフトを販売しています。</p>', '</div>',
     DRAFT if any_draft else ''] + cards
 page('index.html', '小さな業務ソフト（マイクロSaaS） | tetra2585', 'tetra2585 が販売している、ひとつの仕事のための小さな業務ソフトの一覧です。', SITE, any_draft, body)
+# 法人向けサービスの一覧 (01 の駅の行き先)。サービスを足すときは saas.json の business に 1 つ足す。products が true のサービスには、商品が並ぶ
+if data.get('business'):
+    body = ['<div class="head">', '  <p class="of">01 工房の星</p>', '  <h1>法人向けサービス</h1>',
+        '  <p class="lead">tetra2585 が法人向けにご案内しているサービスの一覧です。</p>', '</div>']
+    for s in data['business']:
+        body += ['<section class="sheet">', '  <h2>%s%s</h2>' % (e(s['name']), ('<span class="tag">%s</span>' % e(s['status'])) if s.get('status') else ''), '  <p class="sum">%s</p>' % rich(s['summary'])]
+        if s.get('products'):
+            body += ['  <ul class="kids">'] + ['    <li><a href="/saas/#%s"><b>%s</b><span>%s</span></a></li>' % (e(p['id']), e(p['name']), e(p['summary'])) for p in data['products']] + ['  </ul>']
+        body += ['  <p class="more"><a href="%s">%s</a></p>' % (e(s['href']), e(s['link'])), '</section>']
+    page(os.path.join('..', 'business', 'index.html'), '法人向けサービス | tetra2585', 'tetra2585 の法人向けサービスの一覧です。採用コンテンツ制作と、小さな業務ソフトの販売をご案内しています。', 'https://tetra2585.com/business/', False, body)
+    print('作りました: business/index.html (法人向けサービスの一覧)')
 # 営業メールの署名からリンクする、差出人情報のページ (特定電子メール法の表示)。一覧からはリンクせず、検索にも載せない
 if data.get('mail_sender'):
     body = ['<div class="head">', '  <p class="of">tetra2585 からのメールについて</p>', '  <h1>差出人情報</h1>',

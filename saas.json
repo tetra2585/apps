@@ -13,6 +13,10 @@
   ["お問い合わせ・苦情の連絡先", "sales@tetra2585.com"],
   ["配信停止", "届いたメールに「配信停止」と返信してください。"]
  ],
+ "business": [
+  {"name": "採用コンテンツ制作", "status": "開発中", "summary": "募集職種に合わせて、企業専用の採用ページと、応募者が仕事内容を体験できるWebコンテンツを制作します。", "href": "/recruitment/", "link": "サービスの内容を見る"},
+  {"name": "マイクロSaaS販売", "summary": "ひとつの仕事のための、小さな業務ソフトを販売しています。", "href": "/saas/", "link": "業務ソフトの一覧を見る", "products": true}
+ ],
  "products": [
   {
    "id": "haken-nenpo-note",
