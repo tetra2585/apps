@@ -68,6 +68,131 @@
      ["Who can buy", "Businesses that operate a worker dispatching business (purchase for business use)"]
     ]
    }
+  },
+  {
+   "id": "soudan-calendar",
+   "name": "そうだんカレンダー",
+   "buy": "https://buy.stripe.com/5kQ8wRffq877f0s1GQ6Ri01",
+   "short": "相談支援事業所のための、モニタリング月の予定表です。買い切りで、サーバーを使わず、事業所のパソコンの中だけで動きます。",
+   "summary": [
+    "請求は国保連の簡易入力システム、モニタリングの予定はExcelや紙で。そんな相談支援事業所のための、買い切りの予定表です。",
+    "受給者証の期間を入れると、モニタリング月が出ます。サーバーを使わず、事業所のパソコンの中だけで動きます。"
+   ],
+   "card": [
+    ["対象", "指定特定相談支援・障害児相談支援などの相談支援事業所"],
+    ["価格", "1ライセンス 19,800円（税込）。買い切りで、月額はありません。"],
+    ["動作環境", "Windows または Mac のパソコンで、Google Chrome または Microsoft Edge（新しい版）。インターネットにつながっていなくても動きます。"]
+   ],
+   "lists": [
+    ["こんな事業所に向いています", [
+      "請求は簡易入力システムで足りていて、月額のソフトは入れていない",
+      "モニタリング月をExcelや紙で数えていて、3か月ごと・6か月ごと・当初3か月が混ざるとややこしい",
+      "運営指導の前に、手順の日付の抜けを確かめておきたい"
+    ]],
+    ["向いていない事業所", [
+      "モニタリングの予定を管理できる月額のソフトを、すでに使っている（そのソフトで足りることが多いです）",
+      "請求や計画書の作成まで、1つのソフトで済ませたい",
+      "何人かで同じ記録を、別々のパソコンから同時に使いたい"
+    ]]
+   ],
+   "features": [
+    ["モニタリング月を出す", "受給者証の支給決定期間と、モニタリング期間（毎月・3か月ごと・6か月ごと・月を指定）から、月を出します。新規などの「当初3か月は毎月」も、人ごとに選べます。"],
+    ["今月の予定", "その月にモニタリングがある人の一覧です。担当で絞り、実施日と面接の場所を記録します。"],
+    ["年間カレンダー", "利用者ごとに、12か月を1枚で見ます。"],
+    ["更新の知らせ", "支給決定期間の更新が近い人と、期間が切れている人を出します。"],
+    ["変更届の記録", "モニタリング期間の変更届を、予定に反映します。"],
+    ["運営指導に備える", "計画作成の手順の、日付の抜けや順番の誤りを一覧にし、1人1枚の紙を印刷します。"],
+    ["請求前の確認表", "計画作成とモニタリングが同じ月に重なる人などに、印を付けます。"],
+    ["利用者一覧の取り込み", "Excel の利用者一覧を CSV で保存して、取り込めます。"]
+   ],
+   "limits": [
+    "請求の機能はありません。国保連への請求は、簡易入力システムなど、いまお使いのものでしてください。そうだんカレンダーから請求のデータは送れません。",
+    "記録は、パソコンごとに、そのブラウザの中に保存します。パソコンの間で共有されず、自動ではそろいません。複数のパソコンでの同時入力と、スマートフォンでの利用はできません。別のパソコンへは、保存ファイルで移します。",
+    "モニタリング期間を決めるのは市町村です。扱いが違うところは、お住まいの市町村の決まりで確かめてください。",
+    "制度の改正は、自動では入りません。改正に合わせた版は、メールでお届けします。",
+    "入れた内容は、インターネットに送りません。控えは、事業所で取ってください。"
+   ],
+   "legal": [
+    ["販売価格", "そうだんカレンダー 1ライセンス：19,800円（税込）"],
+    ["使える範囲", "1ライセンスで、1つの相談支援事業所の、同じ事業所のパソコン3台まで使えます。記録はパソコンごとに保存され、パソコンの間では共有されません。"],
+    ["使える期間", "お買い上げの版は、期限なくお使いいただけます。"],
+    ["新しい版", [
+      "購入日から12か月以内に出た版：無料",
+      "それより後に出た版：9,800円（税込）",
+      "新しい版を買わなくても、お手元の版はそのままお使いいただけます。"
+    ]],
+    ["商品代金以外に必要な料金", "ありません。インターネットの通信料は、お客さまのご負担です。"],
+    ["お支払い方法", "クレジットカード（Stripe の支払いページ）"],
+    ["お支払い時期", "ご注文時"],
+    ["引渡し時期", "お支払いの確認後、2営業日以内に、アプリのファイル（zip）とライセンス番号をメールでお送りします。"],
+    ["返品・返金（商品に不備がある場合）", "当方の不具合でソフトが使えず、当方で直せない場合は、全額を返金します。まず sales@tetra2585.com に症状をご連絡ください。"],
+    ["返品・返金（商品に不備がない場合）", "ソフトという商品の性質上、お届け後の返品・返金はできません。"],
+    ["動作環境", "Windows または Mac のパソコンで、Google Chrome または Microsoft Edge（新しい版）。インターネットにつながっていなくても動きます。"],
+    ["販売対象", "指定特定相談支援・障害児相談支援などの相談支援事業所（事業のためのご購入）"],
+    ["適格請求書", "適格請求書発行事業者の登録はしていません。"]
+   ],
+   "en": {
+    "name": "Soudan Calendar (そうだんカレンダー)",
+    "short": "A schedule of monitoring months for consultation support offices in Japan's disability welfare system. It is a one-time purchase, uses no server, and runs only on the computers in your office.",
+    "summary": [
+     "You bill through the Kokuho Rengokai's simple input system (簡易入力システム), and you keep your monitoring schedule in Excel or on paper. This is a one-time-purchase schedule made for consultation support offices like that.",
+     "Enter the period on the recipient certificate, and it works out the monitoring months. It uses no server and runs only on the computers in your office."
+    ],
+    "card": [
+     ["Who it is for", "Consultation support offices, such as designated specified consultation support and consultation support for children with disabilities"],
+     ["Price", "1 license: 19,800 yen (tax included). One-time purchase, no monthly fee."],
+     ["System requirements", "A Windows or Mac computer with Google Chrome or Microsoft Edge (a recent version). It also works without an internet connection."],
+     ["Language", "The software is in Japanese only."]
+    ],
+    "lists": [
+     ["A good fit for offices like these", [
+       "The simple input system is enough for your billing, and you have not brought in monthly-fee software",
+       "You count monitoring months in Excel or on paper, and it gets confusing when every-3-months, every-6-months, and first-3-months cases are mixed",
+       "You want to check for missing dates in the process before an administrative guidance visit"
+     ]],
+     ["Not a good fit for these offices", [
+       "You already use monthly-fee software that can manage monitoring schedules (that software is often enough)",
+       "You want one piece of software to cover everything, including billing and writing plans",
+       "Several people want to use the same records at the same time from different computers"
+     ]]
+    ],
+    "features": [
+     ["Work out monitoring months", "Works out the months from the benefit approval period on the recipient certificate and the monitoring interval (every month, every 3 months, every 6 months, or chosen months). You can also choose \"every month for the first 3 months\", used for new cases and the like, for each person."],
+     ["This month's schedule", "Lists the people who have monitoring in that month. You can filter by staff member and record the date and the place of the interview."],
+     ["Yearly calendar", "Shows 12 months on one sheet for each user."],
+     ["Renewal notices", "Shows people whose benefit approval period is close to renewal, and people whose period has expired."],
+     ["Change notices", "Applies a change notice for the monitoring interval to the schedule."],
+     ["Preparing for an administrative guidance visit", "Lists missing dates and steps out of order in the plan-making process, and prints one sheet per person."],
+     ["Check sheet before billing", "Marks cases such as people whose plan-making and monitoring fall in the same month."],
+     ["Importing your user list", "You can save your Excel user list as CSV and import it."]
+    ],
+    "limits": [
+     "It has no billing function. Please bill the Kokuho Rengokai (National Health Insurance Federation) with what you use now, such as the simple input system. Soudan Calendar cannot send billing data.",
+     "Records are saved on each computer, inside that browser. They are not shared between computers and are not synced automatically. It cannot be used on several computers at the same time, or on a smartphone. To move to another computer, use a saved file.",
+     "Your municipality decides the monitoring interval. Where the handling differs, please check your municipality's rules.",
+     "Changes to the system are not added automatically. We send versions that follow a revision by email.",
+     "What you enter is not sent to the internet. Please keep your own backups at your office."
+    ],
+    "legal": [
+     ["Price", "Soudan Calendar, 1 license: 19,800 yen (tax included)"],
+     ["Scope of use", "One license covers one consultation support office, on up to 3 computers at that office. Records are saved on each computer and are not shared between computers."],
+     ["Period of use", "You can use the version you bought with no time limit."],
+     ["New versions", [
+       "Versions released within 12 months of your purchase date: free",
+       "Versions released after that: 9,800 yen (tax included)",
+       "Even if you do not buy a new version, you can keep using the version you have."
+     ]],
+     ["Fees other than the price", "None. You pay your own internet connection costs."],
+     ["Payment method", "Credit card (Stripe payment page)"],
+     ["Payment timing", "At the time of order"],
+     ["Delivery", "Within 2 business days after we confirm your payment, we email you the app file (zip) and your license number."],
+     ["Returns and refunds (if the product is defective)", "If the software cannot be used because of a defect on our side and we cannot fix it, we refund the full amount. Please first email sales@tetra2585.com and describe the problem."],
+     ["Returns and refunds (if the product is not defective)", "Because this product is software, we cannot accept returns or give refunds after delivery."],
+     ["System requirements", "A Windows or Mac computer with Google Chrome or Microsoft Edge (a recent version). It also works without an internet connection."],
+     ["Who can buy", "Consultation support offices, such as designated specified consultation support and consultation support for children with disabilities (purchase for business use)"],
+     ["Qualified invoices", "We are not registered as a qualified invoice issuer under Japan's invoice system."]
+    ]
+   }
   }
  ],
  "en": {
