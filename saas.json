@@ -14,7 +14,7 @@
   ["配信停止", "届いたメールに「配信停止」と返信してください。"]
  ],
  "business": [
-  {"name": "採用コンテンツ制作", "status": "開発中", "summary": "募集職種に合わせて、企業専用の採用ページと、応募者が仕事内容を体験できるWebコンテンツを制作します。"},
+  {"name": "採用コンテンツ制作", "summary": "応募者が仕事内容を体験できるゲームと、その紹介ページを制作します。いまお使いの採用サイトから、リンクでつなげます。", "href": "/recruitment/", "link": "サービスの内容を見る"},
   {"name": "マイクロSaaS販売", "summary": "ひとつの仕事のための、小さな業務ソフトを販売しています。", "href": "/saas/", "link": "業務ソフトの一覧を見る", "products": true}
  ],
  "products": [
@@ -204,7 +204,7 @@
    "Email": "sales@tetra2585.com"
   },
   "business": [
-   {"name": "Recruitment Content", "status": "In development", "summary": "Custom recruiting pages and web content that lets applicants try the job, built for each role."},
+   {"name": "Recruitment Content", "summary": "Web games that let applicants try the job, with an intro page you link to from your existing recruiting site.", "href": "/recruitment/", "link": "See the service (in Japanese)"},
    {"name": "Micro-SaaS", "summary": "We sell small business software, each made for one job.", "href": "/saas/en/", "link": "See all software", "products": true}
   ]
  }
