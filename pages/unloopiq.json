@@ -10,7 +10,7 @@
   "chip": "#C6B9EC"
  },
  "title": "UNLOOPIQ: a one-minute reset for an earworm | iPhone app",
- "description": "UNLOOPIQ is an iPhone app for when a song keeps playing in your head. It offers short, quiet tasks that help you shift your attention and get back to what you were doing. No account, no ads.",
+ "description": "UNLOOPIQ is an iPhone app for when a song keeps playing in your head. It offers short, quiet tasks that help you shift your attention and get back to what you were doing. No account, no ads, no usage analytics.",
  "ogTitle": "UNLOOPIQ: short resets for a song stuck in your head",
  "ogDescription": "An iPhone app with short, quiet tasks that help you shift your attention when a song keeps playing in your head.",
  "og": {
@@ -20,7 +20,7 @@
   ],
   "chip": "A one-minute reset, one tap to start"
  },
- "ldDescription": "UNLOOPIQ is an iPhone app for when a song keeps playing over and over in your head (an earworm). It offers short, quiet tasks, such as word and memory puzzles and breathing, that help you shift your attention and get back to what you were doing. Records stay on the device, with no account, no ads and no analytics. It supports everyday coping and does not diagnose or treat any condition.",
+ "ldDescription": "UNLOOPIQ is an iPhone app for when a song keeps playing over and over in your head (an earworm). It offers short, quiet tasks, such as word and memory puzzles and breathing, that help you shift your attention and get back to what you were doing. Records stay on the device, with no account, no ads and no usage analytics. It supports everyday coping and does not diagnose or treat any condition.",
  "ld": {
   "operatingSystem": "iOS 16.4 or later",
   "category": "HealthApplication",
@@ -155,7 +155,8 @@
  "privacy": [
   "Records are kept only on your device.",
   "Suggestions are calculated on your device.",
-  "No account, no ads, no analytics."
+  "No account, no ads, no usage analytics.",
+  "To check purchases, the app sends an anonymous ID, purchase information, and some technical data to RevenueCat."
  ],
  "pricing": [
   "The Quick course, two core programs and the acceptance reset need no purchase.",
@@ -183,7 +184,7 @@
   ],
   [
    "Is my data collected?",
-   "Records are kept only on your device, and suggestions are calculated on your device too. There is no account, no ads and no analytics."
+   "Records are kept only on your device, and suggestions are calculated on your device too. No account, no ads, no usage analytics. To check purchases, the app sends an anonymous ID, purchase information, and some technical data to RevenueCat."
   ],
   [
    "What do Pro and Plus add?",
@@ -219,7 +220,7 @@
  "footNote": "UNLOOPIQ supports everyday coping. It does not diagnose or treat any condition, and results vary from person to person. If an earworm affects your sleep or daily life for a long time, please talk to a medical professional. UNLOOPIQ is made by KEISUKE TOMONAGA (tetra2585), an indie developer.",
  "ja": {
   "title": "UNLOOPIQ（アンルーピック）: 頭の中で曲がくり返すときの1分リセット | iPhone アプリ",
-  "description": "UNLOOPIQ は、頭の中で曲がくり返して気になるときのための iPhone アプリです。短くて静かな課題で、注意を切り替えて、していたことに戻るのを手伝います。アカウントも広告もありません。",
+  "description": "UNLOOPIQ は、頭の中で曲がくり返して気になるときのための iPhone アプリです。短くて静かな課題で、注意を切り替えて、していたことに戻るのを手伝います。アカウント登録、広告、利用状況の解析はありません。",
   "ogTitle": "UNLOOPIQ: 頭の中で曲がくり返すときの、短いリセット",
   "ogDescription": "頭の中で曲がくり返して気になるときに。短くて静かな課題で、注意を切り替えるのを手伝う iPhone アプリ。",
   "og": {
@@ -229,7 +230,7 @@
    ],
    "chip": "1タップで始まる、1分のリセット"
   },
-  "ldDescription": "UNLOOPIQ は、頭の中で同じ曲が何度もくり返すとき（イヤーワーム）のための iPhone アプリです。言葉や記憶のパズル、呼吸などの短くて静かな課題で、注意を切り替えて、していたことに戻るのを手伝います。記録は端末の中に残り、アカウント、広告、アナリティクスはありません。日常の対処を支えるもので、病気の診断や治療をするものではありません。",
+  "ldDescription": "UNLOOPIQ は、頭の中で同じ曲が何度もくり返すとき（イヤーワーム）のための iPhone アプリです。言葉や記憶のパズル、呼吸などの短くて静かな課題で、注意を切り替えて、していたことに戻るのを手伝います。記録は端末の中に残り、アカウント登録、広告、利用状況の解析はありません。日常の対処を支えるもので、病気の診断や治療をするものではありません。",
   "hero": {
    "h1": "頭の中の曲が気になるときに。1分のリセット。",
    "lead": "UNLOOPIQ は、頭の中で同じ曲が何度もくり返して気になるときのための iPhone アプリです。短くて静かな課題で、注意を切り替えて、していたことに戻るのを手伝います。",
@@ -354,7 +355,8 @@
   "privacy": [
    "記録は端末の中だけに残ります。",
    "おすすめは端末の中で計算します。",
-   "アカウント、広告、アナリティクスはありません。"
+   "アカウント登録、広告、利用状況の解析はありません。",
+   "購入の確認のため、匿名のIDや購入情報などを課金サービス（RevenueCat）に送ります。"
   ],
   "pricing": [
    "クイックコース、基本の2つのプログラム、「曲をそのままにしておく」リセットは、購入なしで使えます。",
@@ -382,7 +384,7 @@
    ],
    [
     "データは集められますか？",
-    "記録は端末の中だけに残り、おすすめも端末の中で計算します。アカウント、広告、アナリティクスはありません。"
+    "記録は端末の中だけに残り、おすすめも端末の中で計算します。アカウント登録、広告、利用状況の解析はありません。購入の確認のため、匿名のIDや購入情報などを課金サービス（RevenueCat）に送ります。"
    ],
    [
     "Pro と Plus では何が増えますか？",

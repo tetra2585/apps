@@ -20,7 +20,7 @@
   ],
   "chip": "Keeps the video before and after the shot"
  },
- "ldDescription": "PASHLO is an iPhone camera app that calls out \"Say cheese!\" and takes the photo just after the cue. It keeps up to 5 seconds of video before the shot and a bit after, so the moment becomes a short movie. Everything stays on the device and no account is needed. PASHLO Pro is available as a monthly plan with a 7-day free trial, or as a one-time purchase.",
+ "ldDescription": "PASHLO is an iPhone camera app that calls out \"Say cheese!\" and takes the photo just after the cue. It keeps up to 5 seconds of video before the shot and a bit after, so the moment becomes a short movie. Your photos, videos, and voice recordings stay on your device unless you share them, and no account is needed. PASHLO Pro is available as a monthly plan with a 7-day free trial, or as a one-time purchase.",
  "ld": {
   "operatingSystem": "iOS 17.0 or later",
   "category": "MultimediaApplication",
@@ -69,7 +69,7 @@
     "You keep the one shot. PASHLO also keeps up to 5 seconds of video before the shot and a bit after. If someone blinked, you can choose a different instant."
    ]
   ],
-  "note": "Everything stays on your device. No account is needed.",
+  "note": "Your photos, videos, and voice recordings stay on your device unless you share them. No account is needed.",
   "shotStep": 1
  },
  "shots": [
@@ -144,8 +144,9 @@
   ]
  ],
  "privacy": [
-  "Everything stays on your device.",
-  "No account needed."
+  "Your photos, videos, and voice recordings stay on your device unless you share them.",
+  "No account needed.",
+  "To check purchases, the app sends an anonymous ID, purchase information, and some technical data to RevenueCat."
  ],
  "pricing": [
   "PASHLO Pro is optional. It is available as a monthly plan or as a one-time purchase.",
@@ -165,7 +166,7 @@
   ],
   [
    "Are my photos uploaded?",
-   "No. Everything stays on your device, and no account is needed."
+   "No. Your photos, videos, and voice recordings stay on your device unless you share them. No account is needed. To check purchases, the app sends an anonymous ID, purchase information, and some technical data to RevenueCat."
   ],
   [
    "Can I make clips for social media?",
@@ -215,7 +216,7 @@
    ],
    "chip": "撮る前後の動画も、いっしょに残す"
   },
-  "ldDescription": "PASHLO は、アプリが「はーい、チーズ！」と声をかけて、合図のすぐあとにシャッターを切る iPhone のカメラアプリです。撮る前の動画を最大5秒と、撮ったあとの少しの動画を残すので、その一瞬が短いムービーになります。データはすべて端末の中に残り、アカウントは不要です。PASHLO Pro は、7日間の無料トライアルが付いた月額プランか、買い切りで購入できます。",
+  "ldDescription": "PASHLO は、アプリが「はーい、チーズ！」と声をかけて、合図のすぐあとにシャッターを切る iPhone のカメラアプリです。撮る前の動画を最大5秒と、撮ったあとの少しの動画を残すので、その一瞬が短いムービーになります。写真・動画・声は、自分で共有しないかぎり外に送られません。アカウントも不要です。PASHLO Pro は、7日間の無料トライアルが付いた月額プランか、買い切りで購入できます。",
   "hero": {
    "h1": "「はい、チーズ！」は、アプリが言う。",
    "lead": "PASHLO は、アプリが「はーい、チーズ！」と声をかけて、合図のすぐあとにシャッターを切る iPhone のカメラアプリです。撮る前後の動画も残るので、その一瞬が短いムービーになります。",
@@ -254,7 +255,7 @@
      "撮った1枚が残ります。PASHLO は、撮る前の動画を最大5秒と、撮ったあとの少しの動画も残します。目をつぶった人がいたら、別の瞬間を選び直せます。"
     ]
    ],
-   "note": "データはすべて端末の中に残ります。アカウントも不要です。",
+   "note": "写真・動画・声は、自分で共有しないかぎり外に送られません。アカウントも不要です。",
    "shotStep": 1
   },
   "shots": [
@@ -329,8 +330,9 @@
    ]
   ],
   "privacy": [
-   "データはすべて端末の中に残ります。",
-   "アカウントは不要です。"
+   "写真・動画・声は、自分で共有しないかぎり外に送られません。",
+   "アカウントは不要です。",
+   "購入の確認のため、匿名のIDや購入情報などを課金サービス（RevenueCat）に送ります。"
   ],
   "pricing": [
    "PASHLO Pro は任意です。月額プランか、買い切りで購入できます。",
@@ -350,7 +352,7 @@
    ],
    [
     "写真はどこかに送られますか？",
-    "いいえ。データはすべて端末の中に残ります。アカウントも不要です。"
+    "いいえ。写真・動画・声は、自分で共有しないかぎり外に送られません。アカウントも不要です。購入の確認のため、匿名のIDや購入情報などを課金サービス（RevenueCat）に送ります。"
    ],
    [
     "SNS 用の動画は作れますか？",
