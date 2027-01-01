@@ -2,13 +2,14 @@
  "id": "miveliq",
  "name": "Miveliq",
  "storeId": "6823613421",
+ "design": 2,
  "checked": "2026-12-16、バージョン 1.1.2",
  "color": {
   "accent": "#B79BFF",
   "mist": "#EDE5FF",
   "chip": "#F5C77A"
  },
- "title": "Miveliq: lock distracting apps, smile to unlock | iPhone app",
+ "title": "Miveliq: app blocker for iPhone, smile to unlock",
  "description": "Miveliq is an iPhone app that locks the apps you choose, like TikTok or Instagram, and opens them for a few minutes after a short face workout such as holding a smile. Camera video stays on your device. No account.",
  "ogTitle": "Miveliq: lock distracting apps, smile to unlock",
  "ogDescription": "An iPhone app that locks the apps you choose and opens them for a few minutes after a short face workout, such as holding a smile for 8 seconds.",
@@ -48,6 +49,22 @@
    ]
   ]
  },
+ "video": {
+  "src": "assets/miveliq-lp/smile.mp4",
+  "poster": "assets/miveliq-lp/smile-poster.jpg",
+  "label": "Screen recording: holding a smile for 8 seconds while the camera counts, then earning 3 minutes. The face is blurred.",
+  "note": ""
+ },
+ "shots": [
+  [
+   "assets/miveliq-home-en.jpg",
+   "Miveliq home screen: Fogule, the Start Smile hold button and the available time"
+  ],
+  [
+   "assets/miveliq-lp/journey.jpg",
+   "Journey screen: the First 7 days course and today's mission"
+  ]
+ ],
  "howLead": "Three steps, every time you reach for a locked app.",
  "steps": [
   {
@@ -69,6 +86,36 @@
    "text": "You earn a few minutes. Holding a smile for 8 seconds earns 3 minutes. Use the time right away, or save it and use it within 3 days. When the time is up, the app locks again."
   }
  ],
+ "fit": {
+  "title": "Who Miveliq is for",
+  "items": [
+   "People who open TikTok or Instagram without noticing",
+   "People who tap past a time limit and keep scrolling",
+   "People who want a few minutes of an app, not a total ban",
+   "People who want social and video apps locked during work or study hours",
+   "People who need a discreet way to unlock on the train or at work"
+  ],
+  "note": "It is not the right fit if you want a lock you can never lift early. Emergency unlock is available at any time."
+ },
+ "compare": {
+  "title": "How it differs from other app blockers",
+  "lead": "App blockers come in a few types. Miveliq is the type that opens an app for a few minutes after a short face workout.",
+  "items": [
+   [
+    "Blockers that stay shut until a set time",
+    "You cannot use the app until then. With Miveliq, holding a smile for 8 seconds earns 3 minutes."
+   ],
+   [
+    "Blockers that make you wait",
+    "The app opens after a pause. Miveliq asks you to move your face instead, such as smiling or opening and closing your mouth."
+   ],
+   [
+    "Blockers that use exercise or quizzes",
+    "You walk or answer questions to get in. With Miveliq, you can do a short face workout right where you are, even sitting down."
+   ]
+  ],
+  "note": "When the time is up, the app locks again."
+ },
  "features": [
   [
    "17 face workouts",
@@ -150,6 +197,14 @@
   [
    "Can I do the face workouts in public?",
    "Yes. Discreet mode offers subtle face moves, such as firm blinks, that you can do on the train or at work."
+  ],
+  [
+   "Is Miveliq good for people who spend too much time on social media?",
+   "Yes. Miveliq is an iPhone app that locks the apps you choose and puts a short face workout before each one opens. It does not ban them completely; you use them a few minutes at a time."
+  ],
+  [
+   "How is Miveliq different from other app blockers?",
+   "The way you unlock. Miveliq uses 17 face workouts, such as holding a smile. Camera video is processed on your iPhone and is never saved or sent."
   ]
  ],
  "last": {
@@ -164,7 +219,7 @@
  },
  "footNote": "Face workouts are for building a habit of moving your face. They are not medical treatment, and no specific cosmetic result is guaranteed. App limits use iOS Screen Time. Miveliq is made by KEISUKE TOMONAGA (tetra2585), an indie developer.",
  "ja": {
-  "title": "Miveliq（ミベリック）: つい開くアプリをロックして、笑顔で解除 | iPhone アプリ",
+  "title": "Miveliq（ミベリク）: 笑顔で解除するアプリ制限・アプリロック | iPhone アプリ",
   "description": "Miveliq は、TikTok や Instagram など自分で選んだアプリをロックし、笑顔キープなどの短い顔トレをすると数分だけ開ける iPhone アプリです。カメラの映像は iPhone の中だけで処理します。アカウントは不要です。",
   "ogTitle": "Miveliq: つい開くアプリをロックして、笑顔で解除",
   "ogDescription": "選んだアプリをロックし、8秒の笑顔キープなどの短い顔トレをすると数分だけ開ける iPhone アプリ。",
@@ -195,6 +250,22 @@
     ]
    ]
   },
+  "video": {
+   "src": "assets/miveliq-lp/smile-ja.mp4",
+   "poster": "assets/miveliq-lp/smile-ja-poster.jpg",
+   "label": "画面の録画。カメラが数えるあいだ笑顔を8秒キープし、3分をもらう様子。顔はぼかしてあります。",
+   "note": ""
+  },
+  "shots": [
+   [
+    "assets/miveliq-home-ja.jpg",
+    "Miveliq のホーム画面。フォーグルと「笑顔キープをはじめる」のボタン、使える時間"
+   ],
+   [
+    "assets/miveliq-journey-ja.jpg",
+    "Journey の画面。「はじめの7日」のコースと今日のミッション"
+   ]
+  ],
   "howLead": "ロックしたアプリを開くたびに、この3ステップです。",
   "steps": [
    {
@@ -216,6 +287,36 @@
     "text": "数分の「使える時間」がたまります。8秒の笑顔キープで3分です。すぐ使うことも、ためておいて3日以内に使うこともできます。時間が終わると、アプリはまたロックされます。"
    }
   ],
+  "fit": {
+   "title": "こんな人に合います",
+   "items": [
+    "気づくと TikTok や Instagram を開いている人",
+    "「時間制限」の画面が出ても、つい続けてしまう人",
+    "アプリを完全に禁止するのではなく、少しだけ使いたい人",
+    "仕事や勉強の時間だけ、SNS や動画アプリを止めたい人",
+    "電車や職場でも、目立たずに解除したい人"
+   ],
+   "note": "反対に、途中で絶対に外せない強いロックがほしい人には向きません。Miveliq には、いつでも使える「緊急解除」があります。"
+  },
+  "compare": {
+   "title": "ほかのアプリ制限との違い",
+   "lead": "アプリ制限には、いくつかのタイプがあります。Miveliq（ミベリク）は、顔トレをすると数分だけ開くタイプです。",
+   "items": [
+    [
+     "時間まで開けないタイプ",
+     "決めた時間まで使えません。Miveliq は、8秒の笑顔キープで3分だけ使えます。"
+    ],
+    [
+     "待つと開くタイプ",
+     "数秒待てば開きます。Miveliq は、待つ代わりに笑顔や口の開閉など、顔を動かします。"
+    ],
+    [
+     "運動や問題を解くタイプ",
+     "歩いたり、問題に答えたりして開きます。Miveliq は、その場で座ったままでも短い顔トレで開けます。"
+    ]
+   ],
+   "note": "使える時間が終わると、アプリはまたロックされます。"
+  },
   "features": [
    [
     "17種目の顔トレ",
@@ -297,6 +398,14 @@
    [
     "人前でも顔トレはできますか？",
     "はい。しっかりまばたきのように、電車や職場でも目立ちにくい小さな動きの種目があります。"
+   ],
+   [
+    "SNS を見すぎてしまう人に向いていますか？",
+    "はい。Miveliq は、つい開くアプリを自分で選んでロックし、開く前に短い顔トレをはさむ iPhone アプリです。完全に禁止するのではなく、数分ずつ使う形です。"
+   ],
+   [
+    "ほかのアプリ制限アプリと何が違いますか？",
+    "解除のしかたが違います。Miveliq は、笑顔キープなど17種目の顔トレで解除します。カメラの映像は iPhone の中だけで処理し、保存も送信もしません。"
    ]
   ],
   "last": {

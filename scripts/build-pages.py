@@ -10,6 +10,10 @@
 ページを増やすとき: pages/<id>.json を足す → このスクリプト → apps.json の "page" → handoff/site/sitemap.xml に 1 行。
 <id>/index.html と <id>/ja/index.html は手で直さない (作り直すと消える)。scripts/publish.sh が公開の前にこのスクリプトを呼ぶ。"""
 import glob, html, json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+# 公開前の下書きを別の場所に作るとき: TETRA_PAGES (json のフォルダ) と TETRA_OUT (出力先) を指定する。指定がなければ、いつもの場所
+PAGES_ENV, OUT_ENV = os.environ.get('TETRA_PAGES'), os.environ.get('TETRA_OUT')
+import pages_v2 as V2   # 新しいデザイン (json に "design": 2 と書いたアプリだけ)
 
 # ページの決まった言葉 (アプリによらない部分)
 T = {
@@ -26,6 +30,7 @@ T = {
 }
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+PAGES = PAGES_ENV or os.path.join(ROOT, 'pages'); OUT = OUT_ENV or ROOT
 SITE = 'https://tetra2585.com/apps/'
 PROVIDER = json.load(open(os.path.join(ROOT, 'apps.json'), encoding='utf-8'))['provider']
 e = lambda s: html.escape(s, quote=True)
@@ -231,7 +236,7 @@ def build(p, lang='en'):
         '<!-- %s の%sの紹介ページ。scripts/build-pages.py が pages/%s.json から作る。このファイルは手で直さない。' % (p['name'], t['memo'], i),
         '     事実は App Store のページを正とする (確認: %s) -->' % p['checked'],
         ld(app_ld), ld(faq_ld), ld(crumbs),
-        '<style>' + CSS % {'ac': p['color']['accent'], 'mist': p['color']['mist'], 'chip': p['color']['chip']} + '</style>',
+        '<style>' + (V2.CSS if p.get('design') == 2 else CSS) % {'ac': p['color']['accent'], 'mist': p['color']['mist'], 'chip': p['color']['chip']} + '</style>',
         '</head>', '<body>', '',
         '<header class="top"><div class="wrap"><nav aria-label="%s"><ol class="crumbs">' % t['crumbLabel'],
         '  <li><a href="/">tetra2585</a></li>',
@@ -278,7 +283,12 @@ def build(p, lang='en'):
         '    <a href="/apps/?lang=%s" data-keep-src>%s</a>' % (lang, t['all']), '  </nav>',
         '  <p>%s</p>' % e(p['footNote']), '</div></footer>', '',
         '<script>' + JS % {'id': i, 'lang': lang} + '</script>', '</body>', '</html>', '']
-    d = os.path.join(ROOT, i, 'ja') if ja else os.path.join(ROOT, i)
+    if p.get('design') == 2:
+        # 新しいデザイン: <body> から </main> までを入れ替える。head (構造化データなど)・フッター・計測は、上と同じものを使う
+        a, b = out.index('<body>') + 1, out.index('</main>') + 1
+        out[a:b] = [''] + V2.body(p, t, lang, up, cta, img)
+        if p.get('video'): out.insert(len(out) - 4, '<script>' + V2.JS + '</script>')
+    d = os.path.join(OUT, i, 'ja') if ja else os.path.join(OUT, i)
     os.makedirs(d, exist_ok=True)
     open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write('\n'.join(out))
 
@@ -318,7 +328,7 @@ def og_image(p, lang='en'):
     os.makedirs(os.path.join(ROOT, 'assets', p['id'] + '-lp'), exist_ok=True)
     im.save(os.path.join(ROOT, 'assets', p['id'] + '-lp', 'og-ja.jpg' if ja else 'og.jpg'), quality=86, optimize=True)
 
-for path in sorted(glob.glob(os.path.join(ROOT, 'pages', '*.json'))):
+for path in sorted(glob.glob(os.path.join(PAGES, '*.json'))):
     p = json.load(open(path, encoding='utf-8'))
     for lang in ('en', 'ja'):
         build(p, lang)

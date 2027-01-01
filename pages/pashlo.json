@@ -2,13 +2,14 @@
  "id": "pashlo",
  "name": "PASHLO",
  "storeId": "6829155970",
+ "design": 2,
  "checked": "2026-12-16、バージョン 1.0.1",
  "color": {
   "accent": "#FFC94A",
   "mist": "#FFF0C2",
   "chip": "#FF9CC6"
  },
- "title": "PASHLO: the camera app that says \"Say cheese!\" | iPhone app",
+ "title": "PASHLO: voice cue camera for group photos | iPhone app",
  "description": "PASHLO is an iPhone camera app that calls out \"Say cheese!\" and takes the photo just after the cue. It also keeps the video before and after the shot, so the moment becomes a little movie.",
  "ogTitle": "PASHLO: the camera app that says \"Say cheese!\"",
  "ogDescription": "An iPhone camera that calls out \"Say cheese!\", takes the photo just after the cue, and keeps the video before and after the shot.",
@@ -39,6 +40,53 @@
   "mascot": "assets/pashlo-mascot.png",
   "mascotAlt": "Buddy, the PASHLO character",
   "chip": "Voice cue first, then the shutter"
+ },
+ "fit": {
+  "title": "Who PASHLO is for",
+  "items": [
+   "People whose group photos always have someone blinking",
+   "People who want the app to be the one calling \"Say cheese!\"",
+   "People who want the moments around the photo as a little movie",
+   "People who make vertical videos for social media",
+   "People who want their photos to stay on their device"
+  ],
+  "note": "PASHLO Pro is optional."
+ },
+ "compare": {
+  "title": "How PASHLO differs from other camera apps",
+  "lead": "Camera apps take photos in a few ways. PASHLO is the type that calls out a voice cue, then shoots.",
+  "items": [
+   [
+    "Cameras where you press the shutter",
+    "The photo is taken when you press. PASHLO calls out \"Say cheese!\" and takes the photo just after the cue."
+   ],
+   [
+    "Cameras with a timer",
+    "The photo is taken after a few seconds. With PASHLO, a voice calls out, so everyone is ready when the shutter fires."
+   ],
+   [
+    "Cameras that keep only the photo",
+    "You keep the one shot. PASHLO also keeps up to 5 seconds of video before the shot and a bit after. If someone blinked, you can choose a different instant."
+   ]
+  ],
+  "note": "Everything stays on your device. No account is needed.",
+  "shotStep": 1
+ },
+ "shots": [
+  [
+   "assets/pashlo-camera-en.jpg",
+   "Camera screen showing shot 1 of 5 while the voice cue plays"
+  ],
+  [
+   "assets/pashlo-color-en.jpg",
+   "Finish screen with color looks and playback options"
+  ]
+ ],
+ "video": {
+  "src": "assets/pashlo-lp/pashlo-demo-en.mp4",
+  "poster": "assets/pashlo-lp/pashlo-demo-en-poster.jpg",
+  "label": "Screen recording of the shooting screen: the app shows \"Cueing\" and \"Shooting soon\", then takes several shots in a row. The face is covered with a bear sticker.",
+  "note": ""
  },
  "howLead": "From the cue to a clip you can share.",
  "steps": [
@@ -134,6 +182,14 @@
   [
    "Which iPhones are supported?",
    "PASHLO requires iOS 17.0 or later. The app is available in English and Japanese."
+  ],
+  [
+   "Who is PASHLO for?",
+   "PASHLO is for people who take group photos and want everyone ready at the same moment. The app calls out the cue, so nobody has to count down. It also suits people who want a short movie of the moment for social media."
+  ],
+  [
+   "How is PASHLO different from a timer camera?",
+   "A timer takes the photo after a few seconds. PASHLO calls out \"Say cheese!\" before the shutter, keeps video before and after the shot, and lets you choose a different instant if someone blinked."
   ]
  ],
  "last": {
@@ -148,7 +204,7 @@
  },
  "footNote": "PASHLO is made by KEISUKE TOMONAGA (tetra2585), an indie developer.",
  "ja": {
-  "title": "PASHLO（パシュロ）: 「はい、チーズ！」はアプリが言うカメラ | iPhone アプリ",
+  "title": "PASHLO（パシュロ）: 声の合図で撮るカメラアプリ | 集合写真に",
   "description": "PASHLO は、アプリが「はーい、チーズ！」と声をかけて、合図のすぐあとにシャッターを切る iPhone のカメラアプリです。撮る前後の動画も残るので、その一瞬が短いムービーになります。",
   "ogTitle": "PASHLO: 「はい、チーズ！」はアプリが言うカメラ",
   "ogDescription": "アプリが「はーい、チーズ！」と声をかけ、合図のすぐあとに撮影。撮る前後の動画も残す iPhone のカメラアプリ。",
@@ -169,6 +225,53 @@
    "mascot": "assets/pashlo-mascot.png",
    "mascotAlt": "PASHLO のキャラクター、バディ",
    "chip": "声の合図のあとに、シャッター"
+  },
+  "fit": {
+   "title": "こんな人に合います",
+   "items": [
+    "集合写真で、誰かが目をつぶってしまう人",
+    "「撮るよ」と声をかける役を、アプリに任せたい人",
+    "写真の前後の様子も、短いムービーで残したい人",
+    "SNS 用の縦長の動画を作りたい人",
+    "写真をどこにも送らずに使いたい人"
+   ],
+   "note": "PASHLO Pro は任意です。"
+  },
+  "compare": {
+   "title": "ほかのカメラアプリとの違い",
+   "lead": "カメラアプリには、いくつかの撮り方があります。PASHLO（パシュロ）は、アプリが声で合図をしてから撮るタイプです。",
+   "items": [
+    [
+     "自分でシャッターを押すタイプ",
+     "押した瞬間に撮ります。PASHLO は、「はーい、チーズ！」と声をかけて、合図のすぐあとにシャッターを切ります。"
+    ],
+    [
+     "タイマーで撮るタイプ",
+     "数秒後に自動で撮ります。PASHLO は、声をかけるので、全員がそろってからシャッターが切れます。"
+    ],
+    [
+     "写真だけを残すタイプ",
+     "撮った1枚が残ります。PASHLO は、撮る前の動画を最大5秒と、撮ったあとの少しの動画も残します。目をつぶった人がいたら、別の瞬間を選び直せます。"
+    ]
+   ],
+   "note": "データはすべて端末の中に残ります。アカウントも不要です。",
+   "shotStep": 1
+  },
+  "shots": [
+   [
+    "assets/pashlo-camera-ja.jpg",
+    "声の合図が吹き出しで出ているカメラ画面"
+   ],
+   [
+    "assets/pashlo-color-ja.jpg",
+    "色味と再生の設定が並んだ仕上げの画面"
+   ]
+  ],
+  "video": {
+   "src": "assets/pashlo-lp/pashlo-demo-ja.mp4",
+   "poster": "assets/pashlo-lp/pashlo-demo-ja-poster.jpg",
+   "label": "画面の録画。撮ったあとの編集画面で、「舞台裏」の見せ方のムービーが流れる様子。顔はクマのスタンプで隠してあります。",
+   "note": ""
   },
   "howLead": "合図から、シェアできる1本まで。",
   "steps": [
@@ -264,6 +367,14 @@
    [
     "どの iPhone で使えますか？",
     "PASHLO は iOS 17.0 以降が必要です。日本語と英語に対応しています。"
+   ],
+   [
+    "PASHLO はどんな人に向いていますか？",
+    "PASHLO は、集合写真で全員のタイミングをそろえたい人に向いています。アプリが声で合図をするので、誰かが数える必要がありません。その一瞬を、SNS 用の短いムービーにしたい人にも向いています。"
+   ],
+   [
+    "タイマーで撮るカメラと何が違いますか？",
+    "タイマーは、数秒後に自動で撮ります。PASHLO は、シャッターの前に「はーい、チーズ！」と声をかけ、撮る前後の動画も残します。目をつぶった人がいたら、別の瞬間を選び直せます。"
    ]
   ],
   "last": {

@@ -2,13 +2,14 @@
  "id": "lovow",
  "name": "LOVOW",
  "storeId": "6818636846",
+ "design": 2,
  "checked": "2026-12-16、バージョン 1.2.0",
  "color": {
   "accent": "#8FE3D0",
   "mist": "#E2F7F1",
   "chip": "#C9BEFF"
  },
- "title": "LOVOW: turn your love into small actions | iPhone app for couples",
+ "title": "LOVOW: couples app for promises and anniversaries | iPhone",
  "description": "LOVOW is an iPhone app for people who care about someone and want it to show. Decide one small thing to do for them, like making coffee or saying thank you, do it, and keep the moment as a Memory.",
  "ogTitle": "LOVOW: turn your love into small actions",
  "ogDescription": "An iPhone app that turns caring into small, real actions: decide what you will do for them, do it, and keep the moment as a Memory.",
@@ -35,6 +36,53 @@
   "mascot": "assets/fuwari.png",
   "mascotAlt": "Fuwari, the LOVOW character",
   "chip": "Declare → Do → Remember"
+ },
+ "fit": {
+  "title": "Who LOVOW is for",
+  "items": [
+   "People who want to show they care through actions, not only words",
+   "People who think \"I should do that someday\" and then forget",
+   "People who want to prepare a surprise for their partner",
+   "People who want to look back on a year together",
+   "People who want to start quietly, on their own"
+  ],
+  "note": "LOVOW does not promise to change or repair a relationship."
+ },
+ "compare": {
+  "title": "How LOVOW differs from other apps for couples",
+  "lead": "Apps for two come in a few types. LOVOW is the type where you decide what you will do for them first, do it, and keep it.",
+  "items": [
+   [
+    "Apps that count anniversaries",
+    "They show the days until a date. LOVOW has an anniversary countdown too, and also lets you decide on an action for your partner."
+   ],
+   [
+    "Apps that share schedules and to-dos",
+    "They list the chores for two. LOVOW is not a to-do list: it holds what you chose to do for someone you love."
+   ],
+   [
+    "Apps that keep a diary or photos",
+    "They record what happened, afterwards. With LOVOW, you promise first, then keep the moment as a Memory once you have done it."
+   ]
+  ],
+  "note": "Promises just for you stay hidden from your partner. Surprises stay hidden until you deliver them.",
+  "shotStep": 0
+ },
+ "shots": [
+  [
+   "assets/lovow-done-en.jpg",
+   "Done screen after completing the promise Make coffee"
+  ],
+  [
+   "assets/lovow-calendar-en.jpg",
+   "Calendar with hearts on the days a promise was kept"
+  ]
+ ],
+ "video": {
+  "src": "assets/lovow-lp/lovow-demo-en.mp4",
+  "poster": "assets/lovow-lp/lovow-demo-en-poster.jpg",
+  "label": "Screen recording: writing \"Make coffee in the morning\", choosing when and who can see it, then pressing and holding to seal the promise.",
+  "note": ""
  },
  "howLead": "Three steps for each small promise.",
  "steps": [
@@ -132,6 +180,14 @@
   [
    "Which iPhones are supported?",
    "LOVOW is made for iPhone and requires iOS 16.4 or later."
+  ],
+  [
+   "Who is LOVOW for?",
+   "LOVOW is for people who want to show they care through small actions: making coffee, saying thank you, preparing a surprise. You can also start alone, with promises your partner cannot see."
+  ],
+  [
+   "How is LOVOW different from other apps for couples?",
+   "Many apps for couples count anniversaries, share to-dos or keep a diary. LOVOW starts before that: you decide what you will do for your partner, do it, and keep the moment as a Memory."
   ]
  ],
  "last": {
@@ -146,7 +202,7 @@
  },
  "footNote": "LOVOW is made by KEISUKE TOMONAGA (tetra2585), an indie developer.",
  "ja": {
-  "title": "LOVOW（ラボウ）: 大切な人への気持ちを、小さな行動に | ふたりの約束 iPhone アプリ",
+  "title": "LOVOW（ラボウ）: カップルの約束と記念日アプリ | 気持ちを小さな行動に",
   "description": "LOVOW は、大切な人への気持ちを小さな行動に変える iPhone アプリです。「コーヒーを淹れる」「ありがとうを伝える」など、相手のためにすることを先に決めて、実行して、その瞬間を Memory として残します。",
   "ogTitle": "LOVOW: 大切な人への気持ちを、小さな行動に",
   "ogDescription": "相手のためにすることを先に宣言して、実行して、その瞬間を Memory として残す iPhone アプリ。",
@@ -167,6 +223,53 @@
    "mascot": "assets/fuwari.png",
    "mascotAlt": "LOVOW のキャラクター、フワリ",
    "chip": "宣言する → やる → 残す"
+  },
+  "fit": {
+   "title": "こんな人に合います",
+   "items": [
+    "気持ちを、言葉だけでなく行動で伝えたい人",
+    "「いつかやろう」と思ったまま、忘れてしまう人",
+    "相手にサプライズを用意したい人",
+    "ふたりの1年を、あとからふりかえりたい人",
+    "まずはひとりで、こっそり始めたい人"
+   ],
+   "note": "LOVOW は、関係が変わることや良くなることを約束するものではありません。"
+  },
+  "compare": {
+   "title": "ほかのカップル向けアプリとの違い",
+   "lead": "ふたりで使うアプリには、いくつかのタイプがあります。LOVOW（ラボウ）は、相手のためにすることを先に決めて、実行して、残すタイプです。",
+   "items": [
+    [
+     "記念日を数えるタイプ",
+     "記念日までの日数を表示します。LOVOW は、記念日のカウントダウンに加えて、相手のためにする行動を決められます。"
+    ],
+    [
+     "予定や ToDo を共有するタイプ",
+     "ふたりの用事を一覧にします。LOVOW は、ToDo ではなく、大切な人のためにすると自分で決めたことを扱います。"
+    ],
+    [
+     "日記や写真を残すタイプ",
+     "あったことを、あとから記録します。LOVOW は、先に宣言して、実行したあとに Memory として残します。"
+    ]
+   ],
+   "note": "自分だけの約束は、パートナーに見えません。サプライズも、届けるまで見えません。",
+   "shotStep": 0
+  },
+  "shots": [
+   [
+    "assets/lovow-done-ja.jpg",
+    "「コーヒーを淹れる」をやり終えたあとの画面"
+   ],
+   [
+    "assets/lovow-calendar-ja.jpg",
+    "約束を守った日にハートが付いたカレンダー"
+   ]
+  ],
+  "video": {
+   "src": "assets/lovow-lp/lovow-demo-ja.mp4",
+   "poster": "assets/lovow-lp/lovow-demo-ja-poster.jpg",
+   "label": "画面の録画。「朝、コーヒーを淹れる」と書き、いつするかと誰に見せるかを選び、長押しで宣言する様子。",
+   "note": ""
   },
   "howLead": "小さな約束ひとつにつき、3ステップです。",
   "steps": [
@@ -264,6 +367,14 @@
    [
     "どの iPhone で使えますか？",
     "LOVOW は iPhone 用のアプリで、iOS 16.4 以降が必要です。"
+   ],
+   [
+    "LOVOW はどんな人に向いていますか？",
+    "LOVOW は、「コーヒーを淹れる」「ありがとうを伝える」のような小さな行動で、気持ちを伝えたい人に向いています。パートナーに見えない「自分だけの約束」で、ひとりで始めることもできます。"
+   ],
+   [
+    "ほかのカップル向けアプリと何が違いますか？",
+    "カップル向けのアプリには、記念日を数えるもの、ToDo を共有するもの、日記を残すものがあります。LOVOW は、相手のためにすることを先に決めて、実行して、その瞬間を Memory として残します。"
    ]
   ],
   "last": {

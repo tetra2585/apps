@@ -2,13 +2,14 @@
  "id": "toviqu",
  "name": "TOVIQU",
  "storeId": "6826421277",
+ "design": 2,
  "checked": "2026-12-16、バージョン 1.1.0",
  "color": {
   "accent": "#FF9A4D",
   "mist": "#FFE8D4",
   "chip": "#F5C77A"
  },
- "title": "TOVIQU: block distracting apps during your work hours | iPhone app",
+ "title": "TOVIQU: app blocker for work hours | iPhone focus app",
  "description": "TOVIQU is an iPhone app that automatically restricts distracting apps during the work hours you set. Emergency unlock is always instant, phone calls are never restricted, and a Fox Guardian turns focus time into an adventure.",
  "ogTitle": "TOVIQU: block distracting apps during your work hours",
  "ogDescription": "An iPhone app that seals distracting apps automatically during the work hours you set. Emergency unlock is always instant.",
@@ -40,6 +41,47 @@
   "mascotAlt": "The Fox Guardian, the TOVIQU character",
   "chip": "Emergency unlock: always instant"
  },
+ "fit": {
+  "title": "Who TOVIQU is for",
+  "items": [
+   "People who open social media or video apps during work without meaning to",
+   "People who do not want to start a blocker by hand every time",
+   "People who work night shifts that cross midnight",
+   "People who want only their work apps left open",
+   "People who need to unlock right away in an emergency"
+  ],
+  "note": "Sealing apps during your work hours requires TOVIQU PRO."
+ },
+ "compare": {
+  "title": "How TOVIQU differs from other app blockers",
+  "lead": "App blockers come in a few types. TOVIQU is the type that restricts apps automatically, only during the work hours you set.",
+  "items": [
+   [
+    "Blockers with a daily time limit",
+    "You set how long you can use an app each day. TOVIQU works by your days and work hours instead: when your shift ends, the apps open again."
+   ],
+   [
+    "Blockers you start by hand",
+    "You start a focus session each time. With TOVIQU, restrictions start and end with your shift, automatically."
+   ],
+   [
+    "Blockers that make you wait to unlock",
+    "You wait a fixed time before an app opens. TOVIQU asks you to wait a few seconds for a temporary unlock, but the emergency unlock is always instant, with no waiting and no limits."
+   ]
+  ],
+  "note": "Phone calls and emergency calls are never restricted.",
+  "shotStep": 1
+ },
+ "shots": [
+  [
+   "assets/toviqu-home-en.jpg",
+   "On shift screen showing locked status, focus time and shift progress"
+  ],
+  [
+   "assets/toviqu-adventure-en.jpg",
+   "Adventure screen: the fox on floor 7 of the Focus Dungeon, with work quests"
+  ]
+ ],
  "howLead": "Set it once. TOVIQU follows your schedule from then on.",
  "steps": [
   {
@@ -141,6 +183,14 @@
   [
    "Which iPhones are supported?",
    "TOVIQU is made for iPhone and requires iOS 16.4 or later. The app is available in English and Japanese."
+  ],
+  [
+   "Who is TOVIQU for?",
+   "TOVIQU is for people who open distracting apps during work and want the phone to handle it. You set your days and hours once, and the restrictions start and end with your shift. Night shifts that cross midnight are supported."
+  ],
+  [
+   "How is TOVIQU different from other app blockers?",
+   "Many app blockers use a daily time limit or a session you start by hand. TOVIQU restricts apps automatically during the work hours you set, and the emergency unlock is always instant."
   ]
  ],
  "last": {
@@ -155,7 +205,7 @@
  },
  "footNote": "App restrictions use iPhone Screen Time (Family Controls). TOVIQU is made by KEISUKE TOMONAGA (tetra2585), an indie developer.",
  "ja": {
-  "title": "TOVIQU（トビク）: 勤務時間のあいだ、気が散るアプリを自動で封印 | iPhone アプリ",
+  "title": "TOVIQU（トビク）: 仕事中のアプリ制限 | 勤務時間に自動で封印する iPhone アプリ",
   "description": "TOVIQU は、決めた勤務時間のあいだ、気が散るアプリを自動で制限する iPhone アプリです。緊急解除はいつでもすぐ使え、電話は制限されません。集中した時間は、キツネの番人の冒険になります。",
   "ogTitle": "TOVIQU: 勤務時間のあいだ、気が散るアプリを自動で封印",
   "ogDescription": "決めた勤務時間のあいだ、気が散るアプリを自動で封印する iPhone アプリ。緊急解除はいつでもすぐ使えます。",
@@ -177,6 +227,47 @@
    "mascotAlt": "TOVIQU のキャラクター、キツネの番人",
    "chip": "緊急解除は、いつでもすぐ"
   },
+  "fit": {
+   "title": "こんな人に合います",
+   "items": [
+    "仕事中に、つい SNS や動画のアプリを開いてしまう人",
+    "毎回、自分で制限を始めるのが面倒な人",
+    "日付をまたぐ夜勤で働く人",
+    "仕事で使うアプリだけを開けておきたい人",
+    "緊急のときに、すぐ解除できないと困る人"
+   ],
+   "note": "勤務時間中のアプリの封印には TOVIQU PRO が必要です。"
+  },
+  "compare": {
+   "title": "ほかのアプリ制限との違い",
+   "lead": "アプリを制限するアプリには、いくつかのタイプがあります。TOVIQU（トビク）は、決めた勤務時間のあいだだけ、自動で制限するタイプです。",
+   "items": [
+    [
+     "1日の合計時間で制限するタイプ",
+     "1日に使える時間を決めます。TOVIQU は、曜日と勤務時間で制限します。勤務が終わると、また開けるようになります。"
+    ],
+    [
+     "自分で開始するタイプ",
+     "集中を始めるたびに操作します。TOVIQU は、勤務の開始と終了に合わせて、制限が自動で始まり、終わります。"
+    ],
+    [
+     "解除に待ち時間があるタイプ",
+     "開く前に、決まった時間を待ちます。TOVIQU は、一時解除は数秒待ってから開きますが、緊急解除は待ち時間も回数制限もなく、すぐに使えます。"
+    ]
+   ],
+   "note": "電話と緊急通報は制限されません。",
+   "shotStep": 1
+  },
+  "shots": [
+   [
+    "assets/toviqu-home-ja.jpg",
+    "勤務中の画面。ロック中の表示、集中の時間、勤務の進み具合が出ている"
+   ],
+   [
+    "assets/toviqu-adventure-ja.jpg",
+    "冒険の画面。キツネが集中ダンジョンの第7層にいて、勤務クエストが並んでいる"
+   ]
+  ],
   "howLead": "設定は最初の1回だけ。あとは TOVIQU が予定どおりに動きます。",
   "steps": [
    {
@@ -278,6 +369,14 @@
    [
     "どの iPhone で使えますか？",
     "TOVIQU は iPhone 用のアプリで、iOS 16.4 以降が必要です。日本語と英語に対応しています。"
+   ],
+   [
+    "TOVIQU はどんな人に向いていますか？",
+    "TOVIQU は、仕事中に気が散るアプリを開いてしまい、その制限を iPhone に任せたい人に向いています。曜日と時間を一度決めると、勤務の開始と終了に合わせて制限が始まり、終わります。日付をまたぐ夜勤にも対応しています。"
+   ],
+   [
+    "ほかのアプリ制限と何が違いますか？",
+    "アプリ制限には、1日の合計時間で制限するものや、自分で開始するものがあります。TOVIQU は、決めた勤務時間のあいだ、自動で制限します。緊急解除は、いつでもすぐ使えます。"
    ]
   ],
   "last": {
